@@ -6,7 +6,8 @@ import { pathToFileURL } from 'node:url';
 const root = path.resolve(import.meta.dirname, '..');
 const kitUrl = pathToFileURL(path.resolve(root, '../mygita-app/engine/js/content-kit.js')).href;
 const contractUrl = pathToFileURL(path.resolve(root, '../mygita-app/engine/js/media-contract.js')).href;
-const { contentTree, openMedia, publish, checkFile } = await import(kitUrl);
+const { contentTree, openMedia, publish, checkFile, checkMediaFileSize } = await import(kitUrl);
+const { sizeProblems } = await import(pathToFileURL(path.join(root, 'scripts/media-sizes.mjs')).href);
 const { safeMediaPath, selectMediaMount, validateDeckDescriptor } = await import(contractUrl);
 const readJson = async (relative) => JSON.parse(await readFile(path.join(root, relative), 'utf8'));
 const readText = (logical) => readFile(path.join(root, logical), 'utf8');
@@ -70,6 +71,9 @@ for (const entry of catalog.books) {
   }
   await validateVerseMasters(book);
 }
+// Pictures, recordings, decks and portraits within the kit's size limits (MA-28).
+const oversized = sizeProblems([...media.fileIndex.values()], checkMediaFileSize);
+if (oversized.length) throw new Error(`Files over the kit size limits: ${oversized.join('; ')}`);
 for (const entry of media.fileIndex.values()) {
   await assertFile(entry.path);
   const bytes = await readFile(localPath(entry.path));
