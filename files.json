@@ -9313,7 +9313,7 @@
       "media_type": "book",
       "mime_type": "application/json",
       "size": 214931,
-      "hash": "c778d0abf55e568b0920b3cc795e3a84225408bd5b9554ddf4f50dd6993d16f2",
+      "hash": "4de8f952c77f11f023b751a4457521824aca11f1ca9cd25519dd0eb6b1e05448",
       "contract": "manifest",
       "state": "active"
     },
@@ -9438,8 +9438,8 @@
       "path": "book/bhagavad-gita/registry/chapters_en.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 462,
-      "hash": "9c3ce2105b77b17aaa3f81b46dc155400d5632c9fc834081470d9012ae8e1e34",
+      "size": 475,
+      "hash": "854e9c4c56c8c956ef47694dc5d934b2c605f4ca95aefce1c40a349ab6b2af7f",
       "contract": "book-chapter-names",
       "state": "active"
     },
@@ -9447,8 +9447,8 @@
       "path": "book/bhagavad-gita/registry/chapters_kn.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 869,
-      "hash": "cf4f069b9019c5c0bbfb66662673bc46e39b47bc17c3feaeee09fd4fc0ab15e3",
+      "size": 895,
+      "hash": "d8170411af3be4a447c225198c9630b198e40677c6fe9aba4ad1b9abfaec2193",
       "contract": "book-chapter-names",
       "state": "active"
     },
