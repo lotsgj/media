@@ -47,3 +47,21 @@ test('which files belong to the inventory', () => {
   assert.equal(inventory.includes('image/.DS_Store'), false);
   assert.equal(inventory.includes('book/.git/x'), false);
 });
+
+test('book chapter registries map to the kit chapter contracts', () => {
+  assert.equal(inventory.contractFor('book/bhagavad-gita/registry/chapters.csv'), 'book-chapters');
+  assert.equal(inventory.contractFor('book/bhagavad-gita/registry/chapters_en.csv'), 'book-chapter-names');
+  assert.equal(inventory.contractFor('book/purusha-sukta/registry/chapters_sa.csv'), 'book-chapter-names');
+  assert.throws(() => inventory.contractFor('book/bhagavad-gita/registry/verse/chapters.csv'), /explicit contract/);
+});
+
+test('a changed book file outside the registry gets its new hash in the book manifest', async () => {
+  const folder = nodeFolder(root);
+  const edited = 'book/bhagavad-gita/verses/master_en.csv';
+  const changedBytes = Buffer.concat([await folder.read(edited), Buffer.from('\n')]);
+  for (const reuseHashes of [false, true]) {
+    const result = await inventory.build({ kitVersion, ...folder, read: async (path) => (path === edited ? changedBytes : folder.read(path)), sha256, reuseHashes, changed: new Set([edited]) });
+    const manifest = JSON.parse(result.writes.get('book/bhagavad-gita/manifest.json'));
+    assert.equal(manifest.files.find((file) => file.path === edited).hash, await sha256(changedBytes), `reuseHashes ${reuseHashes}`);
+  }
+});

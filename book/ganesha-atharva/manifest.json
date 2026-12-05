@@ -1,7 +1,7 @@
 {
   "book_id": "ganesha-atharva",
   "content_version": "2026.11.08.1",
-  "content_kit_version": "4.20261121-120000",
+  "content_kit_version": "4.20261205-120000",
   "name": {
     "en": "Gaṇeśātharvaśīrṣam",
     "kn": "ಗಣೇಶ ಅಥರ್ವಶೀರ್ಷ",
@@ -53,6 +53,14 @@
       "images": "book/ganesha-atharva/runtime/registry/image/collection.csv"
     }
   },
+  "chapters": {
+    "structural": "book/ganesha-atharva/registry/chapters.csv",
+    "localized": {
+      "sa": "book/ganesha-atharva/registry/chapters_sa.csv",
+      "en": "book/ganesha-atharva/registry/chapters_en.csv",
+      "kn": "book/ganesha-atharva/registry/chapters_kn.csv"
+    }
+  },
   "files": [
     {
       "path": "book/ganesha-atharva/experience/sukta-chant/audio.csv",
@@ -61,6 +69,22 @@
     {
       "path": "book/ganesha-atharva/experience/sukta-chant/image.csv",
       "hash": "52d4314850e29e12419474daa16272eb4ee5c93489f8f6778d1ab31fb11005a8"
+    },
+    {
+      "path": "book/ganesha-atharva/registry/chapters.csv",
+      "hash": "971395b93084b89632fd6ee4eb82a950169f58046b54468339b95cd8ddb5c598"
+    },
+    {
+      "path": "book/ganesha-atharva/registry/chapters_en.csv",
+      "hash": "c332eb6064983acd705e108827bb6ab5dbbb3f3e40f278e155c43d1594e5f113"
+    },
+    {
+      "path": "book/ganesha-atharva/registry/chapters_kn.csv",
+      "hash": "d6deee5e4a642a99f07eb6e94b65bbb529477703fe02b8dc0311b24a199d1e08"
+    },
+    {
+      "path": "book/ganesha-atharva/registry/chapters_sa.csv",
+      "hash": "96d3db77073ba3b0446ef7efca08521027f9d2b08f16e95c0f5a26746cbbcbd7"
     },
     {
       "path": "book/ganesha-atharva/registry/verse/collection-metadata-variants.csv",
@@ -120,15 +144,15 @@
     },
     {
       "path": "book/ganesha-atharva/verses/master_en.csv",
-      "hash": "bc3d73cbaa38016328bd9edbfc5d991a1e9e4712079321ab4d87b526d45c6471"
+      "hash": "7e0858b778e1e0f122f8721a3022e955aa7d1ba276b79da77a948a9c035d102c"
     },
     {
       "path": "book/ganesha-atharva/verses/master_kn.csv",
-      "hash": "28680085fa6d45430a1ae10b8acbb4aa63cac354b0472636e9c43b2ace8531b6"
+      "hash": "90bedf4cf0c2238e50e6d43becb0a318652cea23320908d1a8f1895d540e771e"
     },
     {
       "path": "book/ganesha-atharva/verses/master_sa.csv",
-      "hash": "d7efef5f7f8bebfe5cc84837a1c642c525e01dd2fd6b641ef8a24396c81bb9d7"
+      "hash": "7ecf4993d04b1c99bd792e7aaa41c3ea72ce5aebdaf1d1422e7b30667d680da4"
     }
   ],
   "updated_at": "2026-11-21T07:39:18.557Z"

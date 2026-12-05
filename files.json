@@ -1,5 +1,5 @@
 {
-  "content_kit_version": "4.20261121-120000",
+  "content_kit_version": "4.20261205-120000",
   "mount_id": "media",
   "files": [
     {
@@ -9312,8 +9312,8 @@
       "path": "book/bhagavad-gita/manifest.json",
       "media_type": "book",
       "mime_type": "application/json",
-      "size": 214243,
-      "hash": "c8650b0e39792d42e2b1758abda6d67b20333da8914fb40c9406b043789cc09b",
+      "size": 214930,
+      "hash": "0aed2167db5d60c90f94c307a844a9b4b6169eb6b7eec7eec274a3c0545db8cd",
       "contract": "manifest",
       "state": "active"
     },
@@ -9423,6 +9423,33 @@
       "size": 361,
       "hash": "5cc8a55a4cba04b7aaa282eb910d8426fc9a274529c15ec841e51f909a179a76",
       "contract": "ck4-variant-registry",
+      "state": "active"
+    },
+    {
+      "path": "book/bhagavad-gita/registry/chapters.csv",
+      "media_type": "book",
+      "mime_type": "text/csv",
+      "size": 105,
+      "hash": "efe35047e18693675f03756e6302037e79c97324a54e3568f8b8ee540f6a07e3",
+      "contract": "book-chapters",
+      "state": "active"
+    },
+    {
+      "path": "book/bhagavad-gita/registry/chapters_en.csv",
+      "media_type": "book",
+      "mime_type": "text/csv",
+      "size": 462,
+      "hash": "9c3ce2105b77b17aaa3f81b46dc155400d5632c9fc834081470d9012ae8e1e34",
+      "contract": "book-chapter-names",
+      "state": "active"
+    },
+    {
+      "path": "book/bhagavad-gita/registry/chapters_kn.csv",
+      "media_type": "book",
+      "mime_type": "text/csv",
+      "size": 869,
+      "hash": "cf4f069b9019c5c0bbfb66662673bc46e39b47bc17c3feaeee09fd4fc0ab15e3",
+      "contract": "book-chapter-names",
       "state": "active"
     },
     {
@@ -9744,8 +9771,8 @@
       "path": "book/bhagavad-gita/verses/master_en.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 479042,
-      "hash": "d3114ed158a158cf02a4b1a6b85e97db258b7e9fb54619eaac657d5ee981547a",
+      "size": 462878,
+      "hash": "4f6ed76091f8ad409665fef5507971e0111842ef5d46bcb440dc34147a9ec5a0",
       "contract": "localized-master",
       "state": "active"
     },
@@ -9753,8 +9780,8 @@
       "path": "book/bhagavad-gita/verses/master_kn.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 1045170,
-      "hash": "31352b540ca00b54a2ec308620b4ddbebe2d4bf72ec4acc6756e12a7eb833480",
+      "size": 1013199,
+      "hash": "7ddc8a22dd2878b84c2218a4cf6479c7b6895cfbc2a3ced66d734cd4448352fc",
       "contract": "localized-master",
       "state": "active"
     },
@@ -9762,8 +9789,8 @@
       "path": "book/bhagavad-gita/verses/master_sa.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 571586,
-      "hash": "b0c00302d789413d322d4df6936528cd70bad9209eb361cdc1676ba9a7ea0193",
+      "size": 570827,
+      "hash": "c60f2ba410cb0ebb600f1aaee60a51a5b00f64bcdcfd748d0519824c86d5f7d0",
       "contract": "source-master",
       "state": "active"
     },
@@ -9789,9 +9816,45 @@
       "path": "book/ganesha-atharva/manifest.json",
       "media_type": "book",
       "mime_type": "application/json",
-      "size": 5067,
-      "hash": "8430a6266f183203367e92a2337ba4ac23693ff2cf58de976ee242f267b7a5cc",
+      "size": 5984,
+      "hash": "0ca676fd2654be9cbb758295c979f36a1822bd718a2ca31a7f4c054150d20708",
       "contract": "manifest",
+      "state": "active"
+    },
+    {
+      "path": "book/ganesha-atharva/registry/chapters.csv",
+      "media_type": "book",
+      "mime_type": "text/csv",
+      "size": 14,
+      "hash": "971395b93084b89632fd6ee4eb82a950169f58046b54468339b95cd8ddb5c598",
+      "contract": "book-chapters",
+      "state": "active"
+    },
+    {
+      "path": "book/ganesha-atharva/registry/chapters_en.csv",
+      "media_type": "book",
+      "mime_type": "text/csv",
+      "size": 38,
+      "hash": "c332eb6064983acd705e108827bb6ab5dbbb3f3e40f278e155c43d1594e5f113",
+      "contract": "book-chapter-names",
+      "state": "active"
+    },
+    {
+      "path": "book/ganesha-atharva/registry/chapters_kn.csv",
+      "media_type": "book",
+      "mime_type": "text/csv",
+      "size": 60,
+      "hash": "d6deee5e4a642a99f07eb6e94b65bbb529477703fe02b8dc0311b24a199d1e08",
+      "contract": "book-chapter-names",
+      "state": "active"
+    },
+    {
+      "path": "book/ganesha-atharva/registry/chapters_sa.csv",
+      "media_type": "book",
+      "mime_type": "text/csv",
+      "size": 60,
+      "hash": "96d3db77073ba3b0446ef7efca08521027f9d2b08f16e95c0f5a26746cbbcbd7",
+      "contract": "book-chapter-names",
       "state": "active"
     },
     {
@@ -9924,8 +9987,8 @@
       "path": "book/ganesha-atharva/verses/master_en.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 6173,
-      "hash": "bc3d73cbaa38016328bd9edbfc5d991a1e9e4712079321ab4d87b526d45c6471",
+      "size": 5674,
+      "hash": "7e0858b778e1e0f122f8721a3022e955aa7d1ba276b79da77a948a9c035d102c",
       "contract": "localized-master",
       "state": "active"
     },
@@ -9933,8 +9996,8 @@
       "path": "book/ganesha-atharva/verses/master_kn.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 11737,
-      "hash": "28680085fa6d45430a1ae10b8acbb4aa63cac354b0472636e9c43b2ace8531b6",
+      "size": 10842,
+      "hash": "90bedf4cf0c2238e50e6d43becb0a318652cea23320908d1a8f1895d540e771e",
       "contract": "localized-master",
       "state": "active"
     },
@@ -9942,8 +10005,8 @@
       "path": "book/ganesha-atharva/verses/master_sa.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 23408,
-      "hash": "d7efef5f7f8bebfe5cc84837a1c642c525e01dd2fd6b641ef8a24396c81bb9d7",
+      "size": 22513,
+      "hash": "7ecf4993d04b1c99bd792e7aaa41c3ea72ce5aebdaf1d1422e7b30667d680da4",
       "contract": "source-master",
       "state": "active"
     },
@@ -9969,9 +10032,45 @@
       "path": "book/purusha-sukta/manifest.json",
       "media_type": "book",
       "mime_type": "application/json",
-      "size": 4961,
-      "hash": "ee194fc2c7782958e303650f72d29f96d5dd58598de2f0020d237727152e8898",
+      "size": 5862,
+      "hash": "9d2cd712959baa067c9ba8713bfeb7dc23b04e461634bf91b4181dc8d2203a3c",
       "contract": "manifest",
+      "state": "active"
+    },
+    {
+      "path": "book/purusha-sukta/registry/chapters.csv",
+      "media_type": "book",
+      "mime_type": "text/csv",
+      "size": 14,
+      "hash": "971395b93084b89632fd6ee4eb82a950169f58046b54468339b95cd8ddb5c598",
+      "contract": "book-chapters",
+      "state": "active"
+    },
+    {
+      "path": "book/purusha-sukta/registry/chapters_en.csv",
+      "media_type": "book",
+      "mime_type": "text/csv",
+      "size": 27,
+      "hash": "785fb9e54e0dbb1466671501d96b0c8d30b5e3ec589d6df1d52e9c4cd0e371d8",
+      "contract": "book-chapter-names",
+      "state": "active"
+    },
+    {
+      "path": "book/purusha-sukta/registry/chapters_kn.csv",
+      "media_type": "book",
+      "mime_type": "text/csv",
+      "size": 48,
+      "hash": "22aa5aedf4e751c302d958af3c4fbb7c173244e8b9acdcde347b84dde2463dc2",
+      "contract": "book-chapter-names",
+      "state": "active"
+    },
+    {
+      "path": "book/purusha-sukta/registry/chapters_sa.csv",
+      "media_type": "book",
+      "mime_type": "text/csv",
+      "size": 48,
+      "hash": "64cf4c013c219573b9a7e3d32d6f027ac95a3c88de4cf54f8f21b906e0ec8793",
+      "contract": "book-chapter-names",
       "state": "active"
     },
     {
@@ -10104,8 +10203,8 @@
       "path": "book/purusha-sukta/verses/master_en.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 5193,
-      "hash": "45f524d8ca0ed9585daf7a7d89e4d5f93850d86541ba948910972039aac10620",
+      "size": 4764,
+      "hash": "e6383902a9bb4e65526383fe5b3976e66ac10e4e9de24e8bdc20f8ce81f11c9a",
       "contract": "localized-master",
       "state": "active"
     },
@@ -10113,8 +10212,8 @@
       "path": "book/purusha-sukta/verses/master_kn.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 9727,
-      "hash": "4873e402a5579a7fc381dba676486b033deabca1cd1491ad78afd09c489e40f9",
+      "size": 8752,
+      "hash": "e486a4a52da5e15b4d0ba86813dbfe8302fc4ef6a9190c41e322dadfce25a49c",
       "contract": "localized-master",
       "state": "active"
     },
@@ -10122,8 +10221,8 @@
       "path": "book/purusha-sukta/verses/master_sa.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 19175,
-      "hash": "da49bf2060936a21f7fed376337ec3556a543619a34211efcafc4b4a5e135774",
+      "size": 18200,
+      "hash": "514ec9b985dbc0a7f1a63c2756a1e77d64740c8ec3252669e8aede4e81decfc7",
       "contract": "source-master",
       "state": "active"
     },

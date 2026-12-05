@@ -39,6 +39,8 @@
     if (/\/registry\/(?:verse|question|image|audio|video|deck)\/.+-variants\.csv$/.test(logical)) return 'ck4-variant-registry';
     if (/\/registry\/(?:verse|question|image|audio|video|deck)\/metadata\/.+\.csv$/.test(logical)) return 'ck4-collection-metadata';
     if (/\/registry\/verses\/collection_[a-z-]+\.csv$/.test(logical)) return 'verse-details';
+    if (/^book\/[^/]+\/registry\/chapters\.csv$/.test(logical)) return 'book-chapters';
+    if (/^book\/[^/]+\/registry\/chapters_[a-z-]+\.csv$/.test(logical)) return 'book-chapter-names';
     if (/^registry\/contributors\.csv$/.test(logical)) return 'ck4-contributors-registry';
     if (/^registry\/cue-purposes\.csv$/.test(logical)) return 'ck4-cue-purposes-registry';
     if (/^registry\/languages\.csv$/.test(logical)) return 'ck4-languages-registry';
@@ -94,7 +96,10 @@
       manifest.content_kit_version = kitVersion;
       const bookPrefix = `book/${book.book_id}/`;
       const existing = new Map((manifest.files || []).map((entry) => [entry.path, entry]));
-      for (const path of [...existing.keys()]) if (!sizes.has(path)) existing.delete(path);
+      for (const path of [...existing.keys()]) {
+        if (!sizes.has(path)) existing.delete(path);
+        else existing.set(path, { ...existing.get(path), hash: await hashOf(path) }); // a changed master or asset gets its new hash
+      }
       for (const { path } of listed) {
         if (!path.startsWith(bookPrefix) || !path.includes('/registry/')) continue;
         existing.set(path, { path, hash: await hashOf(path) });

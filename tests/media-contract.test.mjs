@@ -67,3 +67,28 @@ test('the mount inventory explicitly declares every physical contract', async ()
   assert.ok(inventory.files.some((entry) => entry.contract === 'deck'));
   assert.ok(inventory.files.some((entry) => entry.contract === 'ck4-variant-registry'));
 });
+
+test('every book declares its chapter registry, and verse masters join chapters by cid only', async () => {
+  const catalog = JSON.parse(await readFile('catalog.json', 'utf8'));
+  assert.ok(catalog.minimum_kit_version >= '4.20261205-120000', 'installed apps older than the chapter registry kit must update');
+  const contracts = new Map(JSON.parse(await readFile('files.json', 'utf8')).files.map(({ path, contract }) => [path, contract]));
+  for (const entry of catalog.books) {
+    const manifest = JSON.parse(await readFile(entry.manifest, 'utf8'));
+    const root = `book/${entry.book_id}/registry`;
+    assert.equal(manifest.chapters?.structural, `${root}/chapters.csv`, `${entry.book_id} declares chapters.csv`);
+    const declared = new Set(manifest.files.map(({ path }) => path));
+    assert.ok(declared.has(manifest.chapters.structural));
+    assert.equal(contracts.get(manifest.chapters.structural), 'book-chapters');
+    assert.ok(Object.keys(manifest.chapters.localized).length > 0);
+    for (const [language, path] of Object.entries(manifest.chapters.localized)) {
+      assert.equal(path, `${root}/chapters_${language}.csv`);
+      assert.ok(declared.has(path), `${path} is in the manifest files`);
+      assert.equal(contracts.get(path), 'book-chapter-names');
+    }
+    for (const path of Object.values(manifest.runtime_view.verses.masters)) {
+      const header = (await readFile(path, 'utf8')).split(/\r?\n/, 1)[0].split('#');
+      assert.deepEqual(header.slice(0, 3), ['cid', 'snum', 'sid'], path);
+      assert.ok(!header.includes('chapter_name'), `${path} has no chapter_name`);
+    }
+  }
+});

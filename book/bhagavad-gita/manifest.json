@@ -1,7 +1,7 @@
 {
   "book_id": "bhagavad-gita",
   "content_version": "2026.11.08.1",
-  "content_kit_version": "4.20261121-120000",
+  "content_kit_version": "4.20261205-120000",
   "name": {
     "en": "Bhagavad Gita",
     "kn": "ಭಗವದ್ಗೀತೆ",
@@ -138,6 +138,13 @@
       "images": "book/bhagavad-gita/runtime/registry/image/collection.csv",
       "deck": "book/bhagavad-gita/runtime/registry/deck/collection.csv",
       "text": "book/bhagavad-gita/runtime/registry/questions/collection.csv"
+    }
+  },
+  "chapters": {
+    "structural": "book/bhagavad-gita/registry/chapters.csv",
+    "localized": {
+      "en": "book/bhagavad-gita/registry/chapters_en.csv",
+      "kn": "book/bhagavad-gita/registry/chapters_kn.csv"
     }
   },
   "files": [
@@ -4322,6 +4329,18 @@
       "hash": "5cc8a55a4cba04b7aaa282eb910d8426fc9a274529c15ec841e51f909a179a76"
     },
     {
+      "path": "book/bhagavad-gita/registry/chapters.csv",
+      "hash": "efe35047e18693675f03756e6302037e79c97324a54e3568f8b8ee540f6a07e3"
+    },
+    {
+      "path": "book/bhagavad-gita/registry/chapters_en.csv",
+      "hash": "9c3ce2105b77b17aaa3f81b46dc155400d5632c9fc834081470d9012ae8e1e34"
+    },
+    {
+      "path": "book/bhagavad-gita/registry/chapters_kn.csv",
+      "hash": "cf4f069b9019c5c0bbfb66662673bc46e39b47bc17c3feaeee09fd4fc0ab15e3"
+    },
+    {
       "path": "book/bhagavad-gita/registry/deck/collection-metadata-variants.csv",
       "hash": "4998c74dca23b291992faa58fc58ddb6ca7d9db5c0c18ba345df957f180a286d"
     },
@@ -4463,15 +4482,15 @@
     },
     {
       "path": "book/bhagavad-gita/verses/master_en.csv",
-      "hash": "d3114ed158a158cf02a4b1a6b85e97db258b7e9fb54619eaac657d5ee981547a"
+      "hash": "4f6ed76091f8ad409665fef5507971e0111842ef5d46bcb440dc34147a9ec5a0"
     },
     {
       "path": "book/bhagavad-gita/verses/master_kn.csv",
-      "hash": "31352b540ca00b54a2ec308620b4ddbebe2d4bf72ec4acc6756e12a7eb833480"
+      "hash": "7ddc8a22dd2878b84c2218a4cf6479c7b6895cfbc2a3ced66d734cd4448352fc"
     },
     {
       "path": "book/bhagavad-gita/verses/master_sa.csv",
-      "hash": "b0c00302d789413d322d4df6936528cd70bad9209eb361cdc1676ba9a7ea0193"
+      "hash": "c60f2ba410cb0ebb600f1aaee60a51a5b00f64bcdcfd748d0519824c86d5f7d0"
     },
     {
       "path": "deck/bhagavad-gita/gita-sara/1.1.json",

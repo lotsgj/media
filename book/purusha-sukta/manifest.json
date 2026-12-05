@@ -1,7 +1,7 @@
 {
   "book_id": "purusha-sukta",
   "content_version": "2026.11.08.1",
-  "content_kit_version": "4.20261121-120000",
+  "content_kit_version": "4.20261205-120000",
   "name": {
     "en": "Puruṣa Sūktam",
     "kn": "ಪುರುಷ ಸೂಕ್ತ",
@@ -53,6 +53,14 @@
       "images": "book/purusha-sukta/runtime/registry/image/collection.csv"
     }
   },
+  "chapters": {
+    "structural": "book/purusha-sukta/registry/chapters.csv",
+    "localized": {
+      "sa": "book/purusha-sukta/registry/chapters_sa.csv",
+      "en": "book/purusha-sukta/registry/chapters_en.csv",
+      "kn": "book/purusha-sukta/registry/chapters_kn.csv"
+    }
+  },
   "files": [
     {
       "path": "book/purusha-sukta/experience/sukta-chant/audio.csv",
@@ -61,6 +69,22 @@
     {
       "path": "book/purusha-sukta/experience/sukta-chant/image.csv",
       "hash": "2df914737b120e0adfc992308908489b885384e58e870963a71b73936ea56698"
+    },
+    {
+      "path": "book/purusha-sukta/registry/chapters.csv",
+      "hash": "971395b93084b89632fd6ee4eb82a950169f58046b54468339b95cd8ddb5c598"
+    },
+    {
+      "path": "book/purusha-sukta/registry/chapters_en.csv",
+      "hash": "785fb9e54e0dbb1466671501d96b0c8d30b5e3ec589d6df1d52e9c4cd0e371d8"
+    },
+    {
+      "path": "book/purusha-sukta/registry/chapters_kn.csv",
+      "hash": "22aa5aedf4e751c302d958af3c4fbb7c173244e8b9acdcde347b84dde2463dc2"
+    },
+    {
+      "path": "book/purusha-sukta/registry/chapters_sa.csv",
+      "hash": "64cf4c013c219573b9a7e3d32d6f027ac95a3c88de4cf54f8f21b906e0ec8793"
     },
     {
       "path": "book/purusha-sukta/registry/verse/collection-metadata-variants.csv",
@@ -120,15 +144,15 @@
     },
     {
       "path": "book/purusha-sukta/verses/master_en.csv",
-      "hash": "45f524d8ca0ed9585daf7a7d89e4d5f93850d86541ba948910972039aac10620"
+      "hash": "e6383902a9bb4e65526383fe5b3976e66ac10e4e9de24e8bdc20f8ce81f11c9a"
     },
     {
       "path": "book/purusha-sukta/verses/master_kn.csv",
-      "hash": "4873e402a5579a7fc381dba676486b033deabca1cd1491ad78afd09c489e40f9"
+      "hash": "e486a4a52da5e15b4d0ba86813dbfe8302fc4ef6a9190c41e322dadfce25a49c"
     },
     {
       "path": "book/purusha-sukta/verses/master_sa.csv",
-      "hash": "da49bf2060936a21f7fed376337ec3556a543619a34211efcafc4b4a5e135774"
+      "hash": "514ec9b985dbc0a7f1a63c2756a1e77d64740c8ec3252669e8aede4e81decfc7"
     }
   ],
   "updated_at": "2026-11-21T07:39:18.557Z"

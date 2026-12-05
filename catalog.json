@@ -10,7 +10,7 @@
         {
           "id": "all",
           "path": "files.json",
-          "hash": "3ffefd218cc804bfc65f5d99a2b8aa3d9fa1b179f696bfd7a138b5ff0906a99a"
+          "hash": "c83f458a4b0386d6ba373b99e38f304dc2778b43516e459cd4e63a8dbe675ab4"
         }
       ]
     }
@@ -19,17 +19,17 @@
     {
       "book_id": "bhagavad-gita",
       "manifest": "book/bhagavad-gita/manifest.json",
-      "manifest_hash": "c8650b0e39792d42e2b1758abda6d67b20333da8914fb40c9406b043789cc09b"
+      "manifest_hash": "0aed2167db5d60c90f94c307a844a9b4b6169eb6b7eec7eec274a3c0545db8cd"
     },
     {
       "book_id": "ganesha-atharva",
       "manifest": "book/ganesha-atharva/manifest.json",
-      "manifest_hash": "8430a6266f183203367e92a2337ba4ac23693ff2cf58de976ee242f267b7a5cc"
+      "manifest_hash": "0ca676fd2654be9cbb758295c979f36a1822bd718a2ca31a7f4c054150d20708"
     },
     {
       "book_id": "purusha-sukta",
       "manifest": "book/purusha-sukta/manifest.json",
-      "manifest_hash": "ee194fc2c7782958e303650f72d29f96d5dd58598de2f0020d237727152e8898"
+      "manifest_hash": "9d2cd712959baa067c9ba8713bfeb7dc23b04e461634bf91b4181dc8d2203a3c"
     }
   ],
   "registries": {
@@ -37,6 +37,6 @@
     "contributors": "registry/contributors.csv",
     "cue_purposes": "registry/cue-purposes.csv"
   },
-  "content_kit_version": "4.20261121-120000",
-  "minimum_kit_version": "4.20261121-120000"
+  "content_kit_version": "4.20261205-120000",
+  "minimum_kit_version": "4.20261205-120000"
 }
