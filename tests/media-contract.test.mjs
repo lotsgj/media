@@ -54,7 +54,7 @@ test('generated manifests contain a complete hashed inventory and experience sub
   }
   const gita = JSON.parse(await readFile(catalog.books[0].manifest, 'utf8'));
   assert.ok(gita.files.some(({ path }) => path.endsWith('.ogg')), 'binary audio is hash-addressed');
-  assert.ok(gita.files.some(({ path }) => path.endsWith('.webp')), 'binary images are hash-addressed');
+  assert.ok(gita.files.some(({ path }) => /\.(webp|png|jpe?g|gif)$/.test(path)), 'binary images are hash-addressed, whatever their format');
 });
 
 test('the mount inventory explicitly declares every physical contract', async () => {

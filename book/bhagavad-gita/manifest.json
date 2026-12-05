@@ -4258,7 +4258,7 @@
     },
     {
       "path": "book/bhagavad-gita/illustration/gita-sara-default-illustration/catalog.csv",
-      "hash": "da58c8dc5ae4cf7318d74bf8039b5371a5ce87bd31e19f85134d9d7131cd2946"
+      "hash": "4c9b012a8779f060975c1a677f3e0b97d6cd2ec2b344a2d2d106bf4a9a6f5dbb"
     },
     {
       "path": "book/bhagavad-gita/illustration/gita-sara-default-illustration/master_en.csv",
@@ -4577,13 +4577,13 @@
       "hash": "46479213e3d5a5bc996ed40ff10a2c7ce7ab1f1dd6de50738b2e44f561f2e4b7"
     },
     {
-      "path": "image/bhagavad-gita/gita-sara/default/transformation-cycle-clean.png",
-      "hash": "2b9dfa940ff3ee235290e8a21aff6decd538561449e1a721a179ccd6cfb40154"
+      "path": "image/bhagavad-gita/gita-sara/default/transformation-cycle-clean.webp",
+      "hash": "a7ae48fb8a44305c36b81f35e6fc633e314a243d14341f5733da23ba6598f620"
     },
     {
       "path": "image/bhagavad-gita/gita-sara/illustration/1.1-1.webp",
       "hash": "e56776bf8753b5489c83c7bc9ecee0aca36276ec8141bb0de6fa55bc6166b499"
     }
   ],
-  "updated_at": "2026-11-21T15:55:48.698Z"
+  "updated_at": "2026-12-05T10:17:23.277Z"
 }

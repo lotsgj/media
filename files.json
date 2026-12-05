@@ -9258,8 +9258,8 @@
       "path": "book/bhagavad-gita/illustration/gita-sara-default-illustration/catalog.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 99,
-      "hash": "da58c8dc5ae4cf7318d74bf8039b5371a5ce87bd31e19f85134d9d7131cd2946",
+      "size": 100,
+      "hash": "4c9b012a8779f060975c1a677f3e0b97d6cd2ec2b344a2d2d106bf4a9a6f5dbb",
       "contract": "illustration-catalog",
       "state": "active"
     },
@@ -9312,8 +9312,8 @@
       "path": "book/bhagavad-gita/manifest.json",
       "media_type": "book",
       "mime_type": "application/json",
-      "size": 214930,
-      "hash": "2bb44e759443203fdca732a1217d4d0ebdf8e01d3c921628ce047f23218b115d",
+      "size": 214931,
+      "hash": "c778d0abf55e568b0920b3cc795e3a84225408bd5b9554ddf4f50dd6993d16f2",
       "contract": "manifest",
       "state": "active"
     },
@@ -10425,11 +10425,11 @@
       "state": "active"
     },
     {
-      "path": "image/bhagavad-gita/gita-sara/default/transformation-cycle-clean.png",
+      "path": "image/bhagavad-gita/gita-sara/default/transformation-cycle-clean.webp",
       "media_type": "image",
-      "mime_type": "image/png",
-      "size": 2643660,
-      "hash": "2b9dfa940ff3ee235290e8a21aff6decd538561449e1a721a179ccd6cfb40154",
+      "mime_type": "image/webp",
+      "size": 289294,
+      "hash": "a7ae48fb8a44305c36b81f35e6fc633e314a243d14341f5733da23ba6598f620",
       "contract": "asset",
       "state": "active"
     },
