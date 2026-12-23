@@ -4214,7 +4214,7 @@
     },
     {
       "path": "book/bhagavad-gita/chapter-icons/catalog.csv",
-      "hash": "d0f9c5e1775a4dbc527f998e8fa077d7e03b14764b405f9a5f6370bb9fbfb30d"
+      "hash": "39ae910c96a01b3c131a33a83a973a46eb1ad715403e341d358c397a5209f7e7"
     },
     {
       "path": "book/bhagavad-gita/deck/gita-sara-google-decks/catalog.csv",
@@ -4222,15 +4222,15 @@
     },
     {
       "path": "book/bhagavad-gita/experience/gita-700/audio.csv",
-      "hash": "87caf12a7b4493f9f5b9c256c02fa4f90620ca43f724530a4a83633ef9d41689"
+      "hash": "213c72bc78cb656bcd082bb3b435b9405f384c41d20dde366fc7ee69d06974e1"
     },
     {
       "path": "book/bhagavad-gita/experience/gita-700/images.csv",
-      "hash": "76372eae53c451c490b2f530aaf9df563886fc83569801ee07733b21e6edae7e"
+      "hash": "b0e7ed5dcc5fb8c80868bb6ab36d5db4f7953aa4fe2fa39800891792b3812b5d"
     },
     {
       "path": "book/bhagavad-gita/experience/gita-sara/audio.csv",
-      "hash": "ecbe340397035a65fe90f899b4df8e4e62ce5195874a589a402d6d6dceed92a5"
+      "hash": "e4921bb189e1d2baf3a1cf9a2e370e487832d416ff579a3fc5277cd7d1733da0"
     },
     {
       "path": "book/bhagavad-gita/experience/gita-sara/contemplations.csv",
@@ -4250,11 +4250,11 @@
     },
     {
       "path": "book/bhagavad-gita/experience/gita-sara/sequence.csv",
-      "hash": "49645d8a6b9ad5e69b4f56ea772278f6b4e7c88d1282fd03cc007fff1bc4be99"
+      "hash": "0533dbb98ce93751e8e398a66d5a0260b9dd706e5ec8fd5c010c28777cf9dff6"
     },
     {
       "path": "book/bhagavad-gita/experience/gita-yoga/audio.csv",
-      "hash": "211953c8551c158dc2945f9818f8c2b600e9e8ae0e050f63634ef430dbc66a96"
+      "hash": "6b76f95b5dc423cada23f97a5d480c58bf6c1be61bbd9fd206c0779e27a8b0cd"
     },
     {
       "path": "book/bhagavad-gita/illustration/gita-sara-default-illustration/catalog.csv",
@@ -4330,15 +4330,15 @@
     },
     {
       "path": "book/bhagavad-gita/registry/chapters.csv",
-      "hash": "efe35047e18693675f03756e6302037e79c97324a54e3568f8b8ee540f6a07e3"
+      "hash": "73391b5a0a6217d22cef61e1fca72448eb1e97ddadb951cd265b7525da668c95"
     },
     {
       "path": "book/bhagavad-gita/registry/chapters_en.csv",
-      "hash": "854e9c4c56c8c956ef47694dc5d934b2c605f4ca95aefce1c40a349ab6b2af7f"
+      "hash": "10bfb4aa25f9ec77db37b60d31fce77a0d8a8456045f794c84edbaffb6259af8"
     },
     {
       "path": "book/bhagavad-gita/registry/chapters_kn.csv",
-      "hash": "d8170411af3be4a447c225198c9630b198e40677c6fe9aba4ad1b9abfaec2193"
+      "hash": "e212e33957f996276b163dbabfbd8a326bbc313104822d2c98eab45b4fe596de"
     },
     {
       "path": "book/bhagavad-gita/registry/deck/collection-metadata-variants.csv",
@@ -4482,15 +4482,15 @@
     },
     {
       "path": "book/bhagavad-gita/verses/master_en.csv",
-      "hash": "4f6ed76091f8ad409665fef5507971e0111842ef5d46bcb440dc34147a9ec5a0"
+      "hash": "4f1dbe2520669084dbbfac6900cbbad8dd7576fc603f1f6c263e320e9894e03b"
     },
     {
       "path": "book/bhagavad-gita/verses/master_kn.csv",
-      "hash": "7ddc8a22dd2878b84c2218a4cf6479c7b6895cfbc2a3ced66d734cd4448352fc"
+      "hash": "ab09704299ae574ee07c42116fa4e7f484b96ec418eecb70b2639a92f96eb91f"
     },
     {
       "path": "book/bhagavad-gita/verses/master_sa.csv",
-      "hash": "c60f2ba410cb0ebb600f1aaee60a51a5b00f64bcdcfd748d0519824c86d5f7d0"
+      "hash": "96ebbd26d085479dabaf11f6d231456f44b81ce5089526d703591f0fabc4c2d1"
     },
     {
       "path": "deck/bhagavad-gita/gita-sara/1.1.json",
@@ -4499,6 +4499,10 @@
     {
       "path": "deck/bhagavad-gita/gita-sara/2.47.json",
       "hash": "3e420ab0140c65372bb4266029c7d869030463d448c03ef05c6269411e4d85af"
+    },
+    {
+      "path": "image/bhagavad-gita/chapter-icons/auspicious-prayers.svg",
+      "hash": "e2f5ede42fb7182785355856d6d93adeeef4ed38d7940bc3d1793f1303c67737"
     },
     {
       "path": "image/bhagavad-gita/chapter-icons/chapter-01.svg",
@@ -4577,6 +4581,14 @@
       "hash": "46479213e3d5a5bc996ed40ff10a2c7ce7ab1f1dd6de50738b2e44f561f2e4b7"
     },
     {
+      "path": "image/bhagavad-gita/chapter-icons/gita-aarati.svg",
+      "hash": "d7124db36328594c9a9666ae9a1d7021d5c10e6729e9052c655d992d3a3a5586"
+    },
+    {
+      "path": "image/bhagavad-gita/chapter-icons/mangala-shlokas.svg",
+      "hash": "7585b6a0c2eed15d7a2daf94c10ae92337261e48031b00831b2ee40daa202ced"
+    },
+    {
       "path": "image/bhagavad-gita/gita-sara/default/transformation-cycle-clean.webp",
       "hash": "a7ae48fb8a44305c36b81f35e6fc633e314a243d14341f5733da23ba6598f620"
     },
@@ -4585,5 +4597,5 @@
       "hash": "e56776bf8753b5489c83c7bc9ecee0aca36276ec8141bb0de6fa55bc6166b499"
     }
   ],
-  "updated_at": "2026-12-05T10:17:23.277Z"
+  "updated_at": "2026-12-23T05:19:28.484Z"
 }
