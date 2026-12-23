@@ -4242,11 +4242,11 @@
     },
     {
       "path": "book/bhagavad-gita/experience/gita-sara/illustrations.csv",
-      "hash": "c5140b6fc53aaf3ffa43aae72d46cd4f93980efcf4f2097637810074209c1144"
+      "hash": "f4d5ec26571e4e6c9a39c201f9d04b8d7b31926ae3729719a52f707b407f5755"
     },
     {
       "path": "book/bhagavad-gita/experience/gita-sara/media.csv",
-      "hash": "c59377de5d91e0c06cda9c9b96f4119ed9b846a6c45ffd9e83abb434e3135214"
+      "hash": "77856fdba511cf3291a48c939d660d8f553a06390f53ddf01e8516793229bbcb"
     },
     {
       "path": "book/bhagavad-gita/experience/gita-sara/sequence.csv",
@@ -4270,15 +4270,15 @@
     },
     {
       "path": "book/bhagavad-gita/illustration/gita-sara-illustrations/catalog.csv",
-      "hash": "01a0c674e73c58c9416e33a8e5c123fb7f29fd27ef52720efe82cab2e85496d2"
+      "hash": "a7634ec681f74f42d6b0b0c94d32cd9201b71536ea8ca91525f79089dbceb9e4"
     },
     {
       "path": "book/bhagavad-gita/illustration/gita-sara-illustrations/master_en.csv",
-      "hash": "4a2bb93d7d90493ee84fdf71315651c7f069a1c1526234fa26e59d5a429bacb2"
+      "hash": "40a7ec468f6d8973d0518c28c68eecd35b2e16de3dc2454f0386bd09dcef1e34"
     },
     {
       "path": "book/bhagavad-gita/illustration/gita-sara-illustrations/master_kn.csv",
-      "hash": "cf9213d919e4d0b21452e14b6402ff88f79dfa2b4a48468fc6e70c7bc7e04467"
+      "hash": "07668c1d1a3245d99d7b483e2beb8121f6ea287aa8e6e46e4ab80e5f510eafce"
     },
     {
       "path": "book/bhagavad-gita/questions/gita-sara-contemplations/catalog.csv",
@@ -4595,7 +4595,15 @@
     {
       "path": "image/bhagavad-gita/gita-sara/illustration/1.1-1.webp",
       "hash": "e56776bf8753b5489c83c7bc9ecee0aca36276ec8141bb0de6fa55bc6166b499"
+    },
+    {
+      "path": "image/bhagavad-gita/gita-sara/illustration/A.1-1.webp",
+      "hash": "21303b53fd09fa3e2d1c752837974d7c0c668d95904507a9cc2e4ed4a9b94bac"
+    },
+    {
+      "path": "image/bhagavad-gita/gita-sara/illustration/A.2-2.webp",
+      "hash": "853041afe344441336f94216003ba517c700c6c62add54eaa7f9378256265d89"
     }
   ],
-  "updated_at": "2026-12-23T05:19:28.484Z"
+  "updated_at": "2026-12-23T18:46:53.989Z"
 }
