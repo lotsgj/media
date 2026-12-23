@@ -7,7 +7,7 @@
 | **Key word** | guru: the one who carries us across |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 6: a teacher seated under a tree, with sages at his feet |
 | **Image file** | `A.3-1.webp` (see Output file) |
-| **Status** | Brief ready. Not yet generated |
+| **Status** | Generated and listed in Gita Sara (`A.3-1.webp`) |
 
 ## Idea
 
