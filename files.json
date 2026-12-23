@@ -9313,7 +9313,7 @@
       "media_type": "book",
       "mime_type": "application/json",
       "size": 215425,
-      "hash": "790e3e864674ef6d867ecca86c577268b6ffe1e52f4c647b74fdd294f5f98af0",
+      "hash": "b090fc5b59e666576bcd286bd0cc8f8a3c5b9daa74d4a8f368fbc9dfb6870c7e",
       "contract": "manifest",
       "state": "active"
     },
@@ -9771,8 +9771,8 @@
       "path": "book/bhagavad-gita/verses/master_en.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 476383,
-      "hash": "4f1dbe2520669084dbbfac6900cbbad8dd7576fc603f1f6c263e320e9894e03b",
+      "size": 476365,
+      "hash": "0b3fdf429673f7e3581b9d60b43198673be8bb313d95cc40ebe3199ca9b60a79",
       "contract": "localized-master",
       "state": "active"
     },
@@ -9780,8 +9780,8 @@
       "path": "book/bhagavad-gita/verses/master_kn.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 1041394,
-      "hash": "ab09704299ae574ee07c42116fa4e7f484b96ec418eecb70b2639a92f96eb91f",
+      "size": 1041333,
+      "hash": "a7923f9e8b9a7c8ea7d043d402afea7241c1316598ad3beed7d8bce6af54a275",
       "contract": "localized-master",
       "state": "active"
     },
@@ -9789,8 +9789,8 @@
       "path": "book/bhagavad-gita/verses/master_sa.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 588797,
-      "hash": "96ebbd26d085479dabaf11f6d231456f44b81ce5089526d703591f0fabc4c2d1",
+      "size": 588777,
+      "hash": "cddca405d2a4d9735eeb9df1dacbe9acb9f727f553795af9847ad282616fa892",
       "contract": "source-master",
       "state": "active"
     },
