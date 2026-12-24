@@ -1,6 +1,6 @@
 // Lists the picture of each brief in docs/<experience>-<slot>-briefs/ in the tables its experience reads, when the
 // picture exists and the verse has none yet. It covers every experience that shows pictures with its verses. The rules
-// live in scripts/illustrations.cjs, written to be shared with media-admin.
+// live in scripts/illustrations.cjs, shared with media-admin.
 // Nothing is written if any brief or picture is wrong. Rebuild the inventory afterwards.
 //   node scripts/list-illustrations.mjs [media folder]
 import { readFile, readdir, writeFile } from 'node:fs/promises';

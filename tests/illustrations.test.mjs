@@ -99,8 +99,8 @@ test('adding a picture reproduces the committed rows, in Gita Sara order', () =>
 });
 
 test('a verse with its own prefix keeps its full number', () => {
-  const writes = illustrations.add(request({ texts: real, sid: 'R.B.1', fileName: 'R.B.1-1.webp' }));
-  assert.deepEqual(rowsOf(writes.get(FILES.media)).at(-1), ['R', 'B.1', 'R.B.1', '1', 'image', 'gita-sara-illustrations', '1']);
+  const writes = illustrations.add(request({ texts: without('R.B.1').texts, sid: 'R.B.1', fileName: 'R.B.1-1.webp' }));
+  assert.deepEqual(rowsOf(writes.get(FILES.media)).find((row) => row[2] === 'R.B.1'), ['R', 'B.1', 'R.B.1', '1', 'image', 'gita-sara-illustrations', '1']);
 });
 
 test('a verse that already shows a picture or a deck is refused, so nothing is listed twice', () => {
@@ -116,6 +116,20 @@ test('the verse, the file name and the picture number are checked', () => {
   const texts = without('A.3').texts;
   texts.set(FILES.catalog, `${texts.get(FILES.catalog)}A.3#1#${FOLDER}/A.3-1.webp\n`);
   refused({ texts }, /number 1 is already used/);
+});
+
+test('a new picture takes the next number, past every file and row already there', () => {
+  const texts = without('A.3').texts;
+  assert.equal(illustrations.nextFileName(sara, texts, 'A.3', []), 'A.3-1.webp');
+  assert.equal(illustrations.nextFileName(sara, texts, 'A.3', [`${FOLDER}/A.3-1.webp`, `${FOLDER}/A.3-10.webp`, `${FOLDER}/A.31-99.webp`, 'image/other/A.3-50.webp']), 'A.3-11.webp');
+  texts.set(FILES.catalog, `${texts.get(FILES.catalog)}A.3#4#${FOLDER}/A.3-4.webp\n`);
+  assert.equal(illustrations.nextFileName(sara, texts, 'A.3', []), 'A.3-5.webp');
+});
+
+test('the verses still without a picture or deck are listed in order', () => {
+  const free = illustrations.freeVerses(sara, without('A.3').texts);
+  assert.equal(free[0], 'A.3');
+  assert.ok(!free.includes('A.1') && !free.includes('2.47') && free.includes('2.48') === rowsOf(real.get(FILES.verses)).some((row) => row[3] === '2.48'));
 });
 
 test('the picture is checked from its bytes', () => {

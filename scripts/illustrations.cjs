@@ -8,6 +8,8 @@
 //                        there is one per chapter, shared by the experiences, not one per verse.
 //   filesOf(target)    → the paths add() needs in `texts`, a Map<path, text>.
 //   listed(target, texts, sid) → whether the verse already shows a picture (or a deck, where the experience mixes media).
+//   freeVerses(target, texts) → the verses with neither, in reading order.
+//   nextFileName(target, texts, sid, paths) → the name for a new picture, past every number used in `paths` or the tables.
 //   add({ target, texts, sid, fileName, bytes, descriptions: { <language>: text }, checkMediaFileSize })
 //                      → Map<path, new text>, or throws an Error saying what is wrong. `texts` is not changed.
 //                        checkMediaFileSize is Content-Kit's: the size limit is the kit's, not ours.
@@ -88,6 +90,23 @@
     return table.lines.some((line) => table.cell(line, 'sid') === sid);
   }
 
+  function freeVerses(target, texts) {
+    const verses = open(target, texts, 'verses');
+    const shown = open(target, texts, target.files.media ? 'media' : 'pictures');
+    const taken = new Set(shown.lines.map((line) => shown.cell(line, 'sid')));
+    return verses.lines.map((line) => verses.cell(line, 'sid')).filter((sid) => !taken.has(sid));
+  }
+
+  function nextFileName(target, texts, sid, paths) {
+    const prefix = `${target.folder}/${sid}-`;
+    const catalog = open(target, texts, 'catalog');
+    const used = [
+      ...[...paths].filter((file) => file.startsWith(prefix)).map((file) => /^(\d+)\./.exec(file.slice(prefix.length))?.[1]),
+      ...catalog.lines.filter((line) => catalog.cell(line, 'sid') === sid).map((line) => catalog.cell(line, 'order'))
+    ];
+    return `${sid}-${Math.max(0, ...used.map((number) => Number(number) || 0)) + 1}.webp`;
+  }
+
   // Width, height and transparency from a WebP file's first chunk, or null when the bytes are not WebP.
   function webpInfo(bytes) {
     const text = (at) => String.fromCharCode(...bytes.slice(at, at + 4));
@@ -159,5 +178,5 @@
   }
   const markListed = (text, title, fileName) => text.replace(/(\| \*\*Status\*\* \| ).*? \|/, (match, start) => `${start}Listed in ${title} (\`${fileName}\`) |`);
 
-  return { WIDTH, HEIGHT, targets, filesOf, listed, add, webpInfo, readBrief, markListed };
+  return { WIDTH, HEIGHT, targets, filesOf, listed, freeVerses, nextFileName, add, webpInfo, readBrief, markListed };
 });
