@@ -39,4 +39,4 @@ It is already 1122 × 1402 WebP. Copy it unchanged and save it under the name ab
 ## Description
 
 - **English:** Colour-sketch portrait of Sri Narasimha Prabhuji, founder of Light of the Self Foundation.
-- **Kannada (draft, please check):** ಲೈಟ್ ಆಫ್ ದಿ ಸೆಲ್ಫ್ ಫೌಂಡೇಶನ್ ಸಂಸ್ಥಾಪಕರಾದ ಶ್ರೀ ನರಸಿಂಹ ಪ್ರಭೂಜಿ ಅವರ ಬಣ್ಣದ ರೇಖಾಚಿತ್ರ.
+- **Kannada:** ಲೈಟ್ ಆಫ್ ದಿ ಸೆಲ್ಫ್ ಫೌಂಡೇಶನ್ ಸಂಸ್ಥಾಪಕರಾದ ಶ್ರೀ ನರಸಿಂಹ ಪ್ರಭೂಜಿ ಅವರ ಬಣ್ಣದ ರೇಖಾಚಿತ್ರ.

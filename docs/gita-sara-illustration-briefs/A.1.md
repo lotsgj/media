@@ -70,4 +70,4 @@ misshapen or mirrored Om, extra symbols, any other letters or words, people, dei
 ## Description
 
 - **English:** A golden Om glowing in pale mist, its sound spreading outward as soft rings of light and as ripples on still water.
-- **Kannada (draft, please check):** ತಿಳಿ ಮಂಜಿನಲ್ಲಿ ಹೊಳೆಯುವ ಚಿನ್ನದ ಓಂ; ಅದರ ನಾದವು ಬೆಳಕಿನ ಮೃದುವಾದ ವಲಯಗಳಾಗಿ ಮತ್ತು ನಿಶ್ಚಲ ನೀರಿನ ಮೇಲೆ ಅಲೆಗಳಾಗಿ ಹರಡುತ್ತಿದೆ.
+- **Kannada:** ತಿಳಿ ಮಂಜಿನಲ್ಲಿ ಹೊಳೆಯುವ ಚಿನ್ನದ ಓಂ; ಅದರ ನಾದವು ಬೆಳಕಿನ ಮೃದುವಾದ ವಲಯಗಳಾಗಿ ಮತ್ತು ನಿಶ್ಚಲ ನೀರಿನ ಮೇಲೆ ಅಲೆಗಳಾಗಿ ಹರಡುತ್ತಿದೆ.

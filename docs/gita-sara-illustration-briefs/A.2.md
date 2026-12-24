@@ -71,4 +71,4 @@ adult Krishna, muscular body, weapons, discus, conch, battlefield, heavy crown, 
 ## Description
 
 - **English:** Sri Krishna as a smiling child with a peacock feather and flute, sitting in golden light with a sparrow and a fawn beside him.
-- **Kannada (draft, please check):** ಚಿನ್ನದ ಬೆಳಕಿನಲ್ಲಿ ನವಿಲುಗರಿ ಮತ್ತು ಕೊಳಲಿನೊಂದಿಗೆ ಕುಳಿತಿರುವ ನಗುಮುಖದ ಬಾಲಕೃಷ್ಣ; ಪಕ್ಕದಲ್ಲಿ ಗುಬ್ಬಚ್ಚಿ ಮತ್ತು ಜಿಂಕೆಮರಿ.
+- **Kannada:** ಚಿನ್ನದ ಬೆಳಕಿನಲ್ಲಿ ನವಿಲುಗರಿ ಮತ್ತು ಕೊಳಲಿನೊಂದಿಗೆ ಕುಳಿತಿರುವ ನಗುಮುಖದ ಬಾಲಕೃಷ್ಣ; ಪಕ್ಕದಲ್ಲಿ ಗುಬ್ಬಚ್ಚಿ ಮತ್ತು ಜಿಂಕೆಮರಿ.

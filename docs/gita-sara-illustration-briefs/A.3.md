@@ -71,4 +71,4 @@ storm, lightning, sinking or tilting boat, fear, distress, more than two people,
 ## Description
 
 - **English:** A smiling boatman happily ferrying a passenger across choppy water towards a golden shore.
-- **Kannada (draft, please check):** ಅಲೆಗಳಿಂದ ಕೂಡಿದ ನೀರಿನಲ್ಲಿ ಪ್ರಯಾಣಿಕರೊಬ್ಬರನ್ನು ಚಿನ್ನದ ಬೆಳಕಿನ ದಡದತ್ತ ಸಂತೋಷದಿಂದ ಕರೆದೊಯ್ಯುತ್ತಿರುವ ನಗುಮುಖದ ಅಂಬಿಗ.
+- **Kannada:** ಅಲೆಗಳಿಂದ ಕೂಡಿದ ನೀರಿನಲ್ಲಿ ಪ್ರಯಾಣಿಕರೊಬ್ಬರನ್ನು ಚಿನ್ನದ ಬೆಳಕಿನ ದಡದತ್ತ ಸಂತೋಷದಿಂದ ಕರೆದೊಯ್ಯುತ್ತಿರುವ ನಗುಮುಖದ ಅಂಬಿಗ.

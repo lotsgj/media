@@ -69,4 +69,4 @@ second person, deities, multiple faces, halo ring around the head, face in the s
 ## Description
 
 - **English:** A person meditating by a calm river at sunrise, with a path of golden light reaching them across the water.
-- **Kannada (draft, please check):** ಸೂರ್ಯೋದಯದ ವೇಳೆ ಶಾಂತ ನದಿಯ ದಡದಲ್ಲಿ ಧ್ಯಾನಿಸುತ್ತಿರುವ ವ್ಯಕ್ತಿ; ನೀರಿನ ಮೇಲೆ ಅವರತ್ತ ಹರಿದು ಬರುತ್ತಿರುವ ಚಿನ್ನದ ಬೆಳಕು.
+- **Kannada:** ಸೂರ್ಯೋದಯದ ವೇಳೆ ಶಾಂತ ನದಿಯ ದಡದಲ್ಲಿ ಧ್ಯಾನಿಸುತ್ತಿರುವ ವ್ಯಕ್ತಿ; ನೀರಿನ ಮೇಲೆ ಅವರತ್ತ ಹರಿದು ಬರುತ್ತಿರುವ ಚಿನ್ನದ ಬೆಳಕು.

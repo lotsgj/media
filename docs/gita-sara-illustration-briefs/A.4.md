@@ -45,4 +45,4 @@ The line of teachers, shown by the Gita Jyoti website's own "masters and teacher
 ## Description
 
 - **English:** A lotus lamp and a path of golden light, surrounded by portraits of masters and teachers.
-- **Kannada (draft, please check):** ಕಮಲದ ಆಕಾರದ ದೀಪ ಮತ್ತು ಚಿನ್ನದ ಬೆಳಕಿನ ಹಾದಿ; ಅವುಗಳ ಸುತ್ತ ಗುರುಗಳು ಮತ್ತು ಆಚಾರ್ಯರ ಭಾವಚಿತ್ರಗಳು.
+- **Kannada:** ಕಮಲದ ಆಕಾರದ ದೀಪ ಮತ್ತು ಚಿನ್ನದ ಬೆಳಕಿನ ಹಾದಿ; ಅವುಗಳ ಸುತ್ತ ಗುರುಗಳು ಮತ್ತು ಆಚಾರ್ಯರ ಭಾವಚಿತ್ರಗಳು.
