@@ -7,7 +7,7 @@
 | **Key word** | bhargaḥ: the brilliance that inspires our minds |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 9: Goddess Gayatri with five faces, seated on a lotus within a ring of golden light |
 | **Image file** | `A.6-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Generated and listed in Gita Sara (`A.6-1.webp`) |
 
 ## Idea
 
