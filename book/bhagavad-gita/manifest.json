@@ -4242,11 +4242,11 @@
     },
     {
       "path": "book/bhagavad-gita/experience/gita-sara/illustrations.csv",
-      "hash": "7a8e0fce10befc19a3d54369682ff1ead50e0e343bc3ff4a2d3f0732890d92bf"
+      "hash": "60af6788bcd11f01dfa5d20bdb72b563539303e7a1665a5fa2f3503d8bf56bc3"
     },
     {
       "path": "book/bhagavad-gita/experience/gita-sara/media.csv",
-      "hash": "99396d03178140f2534ec079b9cbd54d2533893d2f0a88d015383045830517e9"
+      "hash": "f93c27811221406b26ed1a8ebcad0340a9a6cec09c60590738413c2ce9236187"
     },
     {
       "path": "book/bhagavad-gita/experience/gita-sara/sequence.csv",
@@ -4270,15 +4270,15 @@
     },
     {
       "path": "book/bhagavad-gita/illustration/gita-sara-illustrations/catalog.csv",
-      "hash": "32e90ecf431c84c5e7ecfede1e736d5d6a06b5beebea519200c2d46ce8f4e67a"
+      "hash": "d4aa4bcf279d975d26357978cea4a0ae0cd7ff3500d8cef53c6e3be08197f769"
     },
     {
       "path": "book/bhagavad-gita/illustration/gita-sara-illustrations/master_en.csv",
-      "hash": "8bc85bda7350e6845dd4f5276a8da1aef80cdeef2fc14c792425c0b3632fc521"
+      "hash": "ae7b32e84937f6513e31eb3b636d3da0f6ae4d6193684eae93d5ccd3a22ebffa"
     },
     {
       "path": "book/bhagavad-gita/illustration/gita-sara-illustrations/master_kn.csv",
-      "hash": "79c7f01dd0069e2323b5ddff2314e5c0ced5ef626d77491a477ece7cfe54bc55"
+      "hash": "a65393a9c58fcb604e7d0fcb830c33296bf8f4259ca345c45c3b6462d50af4d1"
     },
     {
       "path": "book/bhagavad-gita/questions/gita-sara-contemplations/catalog.csv",
@@ -4607,7 +4607,15 @@
     {
       "path": "image/bhagavad-gita/gita-sara/illustration/A.3-1.webp",
       "hash": "dce1f08380cb2203d1983edcd778ed65178140e5157d18489f0185b7c923c2f4"
+    },
+    {
+      "path": "image/bhagavad-gita/gita-sara/illustration/A.4-1.webp",
+      "hash": "937ed797c6f732afb01e107ecaed65d009ecb3a75431a2de1a03a59d5b91c8bd"
+    },
+    {
+      "path": "image/bhagavad-gita/gita-sara/illustration/A.5-1.webp",
+      "hash": "28789759e04997ae66aa67e85efd859e6e9824b373b50dd91a72256377620fac"
     }
   ],
-  "updated_at": "2026-12-23T18:57:17.280Z"
+  "updated_at": "2026-12-24T04:18:40.186Z"
 }
