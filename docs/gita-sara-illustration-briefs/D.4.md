@@ -7,7 +7,7 @@
 | **Key word** | dogdhā gopāla-nandanaḥ: Krishna, the cowherd's son, who milks the cows |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 15: Krishna as a child, his arm around a white calf, with peacock feathers around him |
 | **Image file** | `D.4-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`D.4-1.webp`) |
 
 ## Idea
 

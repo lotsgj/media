@@ -7,7 +7,7 @@
 | **Key word** | kaṃsa-cāṇūra-mardanam: the one who overcame Kamsa and Chanura |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 16: young Krishna swinging half of the great broken bow in the palace arena at Mathura, with Balarama behind him and fallen fighters at his feet |
 | **Image file** | `D.5-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`D.5-1.webp`) |
 
 ## Idea
 

@@ -7,7 +7,7 @@
 | **Key word** | yat-kṛpā: whose compassion |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 19: Krishna and Radha above; below, a close view of Krishna with closed eyes, embracing a friend |
 | **Image file** | `D.8-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`D.8-1.webp`) |
 
 ## Idea
 

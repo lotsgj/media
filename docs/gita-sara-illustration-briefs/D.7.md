@@ -7,7 +7,7 @@
 | **Key word** | gītārtha-gandha: the meaning of the Gita, the fragrance of the Mahabharata lotus |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 18: scenes from the Mahabharata with Krishna at the centre, and the words "Heart of Mahabharata is Gita" beside a red heart |
 | **Image file** | `D.7-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`D.7-1.webp`) |
 
 ## Idea
 

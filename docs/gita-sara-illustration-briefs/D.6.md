@@ -7,7 +7,7 @@
 | **Key word** | kaivartakaḥ keśavaḥ: Keshava, the boatman |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 17: Krishna resting with a calf and a peacock. The slide does not show the river, so this picture follows the verse |
 | **Image file** | `D.6-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`D.6-1.webp`) |
 
 ## Idea
 

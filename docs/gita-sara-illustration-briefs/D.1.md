@@ -7,7 +7,7 @@
 | **Key word** | grathitām: the Gita, taught to Arjuna and set by Vyasa within the Mahabharata |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 12: above, Krishna teaching a kneeling Arjuna beside the chariot; below, Vyasa writing, with old manuscript pages |
 | **Image file** | `D.1-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`D.1-1.webp`) |
 
 ## Idea
 

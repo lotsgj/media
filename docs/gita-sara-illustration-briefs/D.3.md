@@ -7,7 +7,7 @@
 | **Key word** | jñānamudrā: the hand gesture of wisdom |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 14: Krishna standing with a cane in one hand and the other raised, with Arjuna kneeling before him |
 | **Image file** | `D.3-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`D.3-1.webp`) |
 
 ## Idea
 

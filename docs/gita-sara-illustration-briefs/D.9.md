@@ -7,7 +7,7 @@
 | **Key word** | yasyāntaṃ na viduḥ: whose limit no one knows |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 20: a line drawing of the cosmic form, with many heads and arms and the planets around it, above Arjuna and Krishna |
 | **Image file** | `D.9-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`D.9-1.webp`) |
 
 ## Idea
 

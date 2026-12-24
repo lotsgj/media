@@ -7,7 +7,7 @@
 | **Key word** | jñānamayaḥ pradīpaḥ: the lamp of wisdom that Vyasa lit |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 13: Vyasa seated under a tree by a lake, one hand raised in blessing, with books in front of him |
 | **Image file** | `D.2-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`D.2-1.webp`) |
 
 ## Idea
 
