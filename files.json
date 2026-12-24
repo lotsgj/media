@@ -9219,6 +9219,33 @@
       "state": "active"
     },
     {
+      "path": "book/bhagavad-gita/experience/gita-sara/groups.csv",
+      "media_type": "book",
+      "mime_type": "text/csv",
+      "size": 497,
+      "hash": "987a10fe1c9b36c75d40fe62d5ae8ad67ed005835ba7f758028e0359bb6ac7a3",
+      "contract": "navigation-groups",
+      "state": "active"
+    },
+    {
+      "path": "book/bhagavad-gita/experience/gita-sara/groups_en.csv",
+      "media_type": "book",
+      "mime_type": "text/csv",
+      "size": 513,
+      "hash": "039db7dda567b0083c0ccfef442874b3dcf2b5872cca64823a58738e5098f6a3",
+      "contract": "navigation-group-names",
+      "state": "active"
+    },
+    {
+      "path": "book/bhagavad-gita/experience/gita-sara/groups_kn.csv",
+      "media_type": "book",
+      "mime_type": "text/csv",
+      "size": 907,
+      "hash": "8a988e02ddd3c5ff7f517df52101364415f96ee44fa273fb0cb7fffc4bb7e006",
+      "contract": "navigation-group-names",
+      "state": "active"
+    },
+    {
       "path": "book/bhagavad-gita/experience/gita-sara/illustrations.csv",
       "media_type": "book",
       "mime_type": "text/csv",
@@ -9243,6 +9270,42 @@
       "size": 2096,
       "hash": "0533dbb98ce93751e8e398a66d5a0260b9dd706e5ec8fd5c010c28777cf9dff6",
       "contract": "sequence",
+      "state": "active"
+    },
+    {
+      "path": "book/bhagavad-gita/experience/gita-sara/tattvamasi-order.csv",
+      "media_type": "book",
+      "mime_type": "text/csv",
+      "size": 4745,
+      "hash": "cf698a44ea31e3e826cd9618a21c96cb5af7eccba1d46175f340cb579abe1944",
+      "contract": "navigation-sequence",
+      "state": "active"
+    },
+    {
+      "path": "book/bhagavad-gita/experience/gita-sara/views.csv",
+      "media_type": "book",
+      "mime_type": "text/csv",
+      "size": 200,
+      "hash": "e462a40e00e5a5ce83780c356f9c05b7349e3fdb528a121df56f4bb78663835a",
+      "contract": "navigation-views",
+      "state": "active"
+    },
+    {
+      "path": "book/bhagavad-gita/experience/gita-sara/views_en.csv",
+      "media_type": "book",
+      "mime_type": "text/csv",
+      "size": 55,
+      "hash": "15ebca4ec8430b741adeef6b72b8785ddee96bd5d80903ed25dbecc43e744278",
+      "contract": "navigation-view-names",
+      "state": "active"
+    },
+    {
+      "path": "book/bhagavad-gita/experience/gita-sara/views_kn.csv",
+      "media_type": "book",
+      "mime_type": "text/csv",
+      "size": 92,
+      "hash": "57d84da4f71a1cbaa30bb9d64e94f44123fa75e1fb834ad5f3d3ecd989dae959",
+      "contract": "navigation-view-names",
       "state": "active"
     },
     {
@@ -9312,8 +9375,8 @@
       "path": "book/bhagavad-gita/manifest.json",
       "media_type": "book",
       "mime_type": "application/json",
-      "size": 216415,
-      "hash": "3780d0beddbc7c903237197552b5ab6af986937e735b2ed7a7b11503d4d4bba9",
+      "size": 218552,
+      "hash": "9c8132b75e2a90235ac5845baedb79cb9a7871642c07139403bb458b2a245f79",
       "contract": "manifest",
       "state": "active"
     },

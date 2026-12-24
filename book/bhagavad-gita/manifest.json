@@ -103,10 +103,29 @@
         "book/bhagavad-gita/experience/gita-sara/audio.csv",
         "book/bhagavad-gita/experience/gita-sara/contemplations.csv",
         "book/bhagavad-gita/experience/gita-sara/decks.csv",
+        "book/bhagavad-gita/experience/gita-sara/groups.csv",
+        "book/bhagavad-gita/experience/gita-sara/groups_en.csv",
+        "book/bhagavad-gita/experience/gita-sara/groups_kn.csv",
         "book/bhagavad-gita/experience/gita-sara/illustrations.csv",
         "book/bhagavad-gita/experience/gita-sara/media.csv",
-        "book/bhagavad-gita/experience/gita-sara/sequence.csv"
-      ]
+        "book/bhagavad-gita/experience/gita-sara/sequence.csv",
+        "book/bhagavad-gita/experience/gita-sara/tattvamasi-order.csv",
+        "book/bhagavad-gita/experience/gita-sara/views.csv",
+        "book/bhagavad-gita/experience/gita-sara/views_en.csv",
+        "book/bhagavad-gita/experience/gita-sara/views_kn.csv"
+      ],
+      "navigation": {
+        "views": "book/bhagavad-gita/experience/gita-sara/views.csv",
+        "view_names": {
+          "en": "book/bhagavad-gita/experience/gita-sara/views_en.csv",
+          "kn": "book/bhagavad-gita/experience/gita-sara/views_kn.csv"
+        },
+        "groups": "book/bhagavad-gita/experience/gita-sara/groups.csv",
+        "group_names": {
+          "en": "book/bhagavad-gita/experience/gita-sara/groups_en.csv",
+          "kn": "book/bhagavad-gita/experience/gita-sara/groups_kn.csv"
+        }
+      }
     },
     {
       "id": "gita-yoga",
@@ -4241,6 +4260,18 @@
       "hash": "d53a8d4ccd15db1e7135d73edd9b6feb5a91345f17b7d798df6bdaaa1175862a"
     },
     {
+      "path": "book/bhagavad-gita/experience/gita-sara/groups.csv",
+      "hash": "987a10fe1c9b36c75d40fe62d5ae8ad67ed005835ba7f758028e0359bb6ac7a3"
+    },
+    {
+      "path": "book/bhagavad-gita/experience/gita-sara/groups_en.csv",
+      "hash": "039db7dda567b0083c0ccfef442874b3dcf2b5872cca64823a58738e5098f6a3"
+    },
+    {
+      "path": "book/bhagavad-gita/experience/gita-sara/groups_kn.csv",
+      "hash": "8a988e02ddd3c5ff7f517df52101364415f96ee44fa273fb0cb7fffc4bb7e006"
+    },
+    {
       "path": "book/bhagavad-gita/experience/gita-sara/illustrations.csv",
       "hash": "f371394621d827373dd26533bd5232a89623454515fa80204d93e785de948bc5"
     },
@@ -4251,6 +4282,22 @@
     {
       "path": "book/bhagavad-gita/experience/gita-sara/sequence.csv",
       "hash": "0533dbb98ce93751e8e398a66d5a0260b9dd706e5ec8fd5c010c28777cf9dff6"
+    },
+    {
+      "path": "book/bhagavad-gita/experience/gita-sara/tattvamasi-order.csv",
+      "hash": "cf698a44ea31e3e826cd9618a21c96cb5af7eccba1d46175f340cb579abe1944"
+    },
+    {
+      "path": "book/bhagavad-gita/experience/gita-sara/views.csv",
+      "hash": "e462a40e00e5a5ce83780c356f9c05b7349e3fdb528a121df56f4bb78663835a"
+    },
+    {
+      "path": "book/bhagavad-gita/experience/gita-sara/views_en.csv",
+      "hash": "15ebca4ec8430b741adeef6b72b8785ddee96bd5d80903ed25dbecc43e744278"
+    },
+    {
+      "path": "book/bhagavad-gita/experience/gita-sara/views_kn.csv",
+      "hash": "57d84da4f71a1cbaa30bb9d64e94f44123fa75e1fb834ad5f3d3ecd989dae959"
     },
     {
       "path": "book/bhagavad-gita/experience/gita-yoga/audio.csv",
@@ -4621,5 +4668,5 @@
       "hash": "90cca39f25a3302e23b615b5c2ef37ff651b9699d7f4c43b63ecb9d9d2e1631a"
     }
   ],
-  "updated_at": "2026-12-24T05:19:07.601Z"
+  "updated_at": "2026-12-24T07:31:01.105Z"
 }
