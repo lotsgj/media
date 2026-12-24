@@ -41,6 +41,12 @@
     if (/\/registry\/verses\/collection_[a-z-]+\.csv$/.test(logical)) return 'verse-details';
     if (/^book\/[^/]+\/registry\/chapters\.csv$/.test(logical)) return 'book-chapters';
     if (/^book\/[^/]+\/registry\/chapters_[a-z-]+\.csv$/.test(logical)) return 'book-chapter-names';
+    // An experience's navigation views (MA-31): the views, their groups, names per language, and one <view>-order.csv per grouped view.
+    if (/^book\/[^/]+\/experience\/[^/]+\/views\.csv$/.test(logical)) return 'navigation-views';
+    if (/^book\/[^/]+\/experience\/[^/]+\/views_[a-z-]+\.csv$/.test(logical)) return 'navigation-view-names';
+    if (/^book\/[^/]+\/experience\/[^/]+\/groups\.csv$/.test(logical)) return 'navigation-groups';
+    if (/^book\/[^/]+\/experience\/[^/]+\/groups_[a-z-]+\.csv$/.test(logical)) return 'navigation-group-names';
+    if (/^book\/[^/]+\/experience\/[^/]+\/[a-z0-9-]+-order\.csv$/.test(logical)) return 'navigation-sequence';
     if (/^registry\/contributors\.csv$/.test(logical)) return 'ck4-contributors-registry';
     if (/^registry\/cue-purposes\.csv$/.test(logical)) return 'ck4-cue-purposes-registry';
     if (/^registry\/languages\.csv$/.test(logical)) return 'ck4-languages-registry';

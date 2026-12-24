@@ -48,6 +48,22 @@ test('which files belong to the inventory', () => {
   assert.equal(inventory.includes('book/.git/x'), false);
 });
 
+test('navigation view files map to the kit navigation contracts', async () => {
+  const folder = 'book/bhagavad-gita/experience/gita-sara';
+  const expected = {
+    'views.csv': 'navigation-views',
+    'views_en.csv': 'navigation-view-names',
+    'groups.csv': 'navigation-groups',
+    'groups_kn.csv': 'navigation-group-names',
+    'tattvamasi-order.csv': 'navigation-sequence'
+  };
+  for (const [name, contract] of Object.entries(expected)) assert.equal(inventory.contractFor(`${folder}/${name}`), contract);
+  const { describe } = await import('../../mygita-app/engine/js/content-kit.js');
+  for (const contract of Object.values(expected)) assert.ok(describe().contracts[contract], `the kit knows ${contract}`);
+  assert.throws(() => inventory.contractFor('book/bhagavad-gita/registry/views.csv'), /explicit contract/);
+  assert.throws(() => inventory.contractFor(`${folder}/topics.csv`), /explicit contract/);
+});
+
 test('book chapter registries map to the kit chapter contracts', () => {
   assert.equal(inventory.contractFor('book/bhagavad-gita/registry/chapters.csv'), 'book-chapters');
   assert.equal(inventory.contractFor('book/bhagavad-gita/registry/chapters_en.csv'), 'book-chapter-names');

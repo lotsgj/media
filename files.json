@@ -1,5 +1,5 @@
 {
-  "content_kit_version": "4.20261205-145320",
+  "content_kit_version": "4.20261224-114818",
   "mount_id": "media",
   "files": [
     {
@@ -9313,7 +9313,7 @@
       "media_type": "book",
       "mime_type": "application/json",
       "size": 216415,
-      "hash": "f23fbb07d2af327dccde352e0f20be642cf7e278d60df8bedf4d59011e77c9fa",
+      "hash": "3780d0beddbc7c903237197552b5ab6af986937e735b2ed7a7b11503d4d4bba9",
       "contract": "manifest",
       "state": "active"
     },
@@ -9817,7 +9817,7 @@
       "media_type": "book",
       "mime_type": "application/json",
       "size": 5984,
-      "hash": "2c71328458678857310c686f81e896f46711186d903eff444a3911235729ee97",
+      "hash": "85805a8492f23f478e5c1b9101e1a7be8f35f0c7f19760381cf80d0bc1c71eee",
       "contract": "manifest",
       "state": "active"
     },
@@ -10033,7 +10033,7 @@
       "media_type": "book",
       "mime_type": "application/json",
       "size": 5862,
-      "hash": "76b96d6929db385f4d2e47c7378b389486563db3e3347df7add447f954c36328",
+      "hash": "02b0b5750b64217c4f52bd8173ec85c051f5c160ec4960b4ad9440de142ea95f",
       "contract": "manifest",
       "state": "active"
     },
