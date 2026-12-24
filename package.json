@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "list:illustrations": "node scripts/list-illustrations.mjs",
     "build:inventory": "node scripts/build-content-kit4.mjs",
     "publish": "node scripts/publish-media.mjs",
     "validate": "node scripts/validate-media.mjs",
