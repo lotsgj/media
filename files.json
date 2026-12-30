@@ -11040,8 +11040,8 @@
       "path": "registry/experiences_en.csv",
       "media_type": "registry",
       "mime_type": "text/csv",
-      "size": 1612,
-      "hash": "b451666302330d0a361a7bbf8d77cd8f9f30fa931df608aafd4fa589d26268de",
+      "size": 1717,
+      "hash": "152c89a9f542caa89dad41c6f4c4c99d270a9406b6f0b390fc2bb1e388e0cf7a",
       "contract": "platform-experience-names",
       "state": "active"
     },
@@ -11049,8 +11049,8 @@
       "path": "registry/experiences_kn.csv",
       "media_type": "registry",
       "mime_type": "text/csv",
-      "size": 3392,
-      "hash": "7e332669cf22aa7ad96ba7cbfe6650a61d0c23ca8dcb068fd88149c2f4a047ee",
+      "size": 3667,
+      "hash": "266cb5891ef5f09d57a680627d148e0f35a00d3db8c1b7fed2754c0d06ea4229",
       "contract": "platform-experience-names",
       "state": "active"
     },
