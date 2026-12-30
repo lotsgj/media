@@ -1,7 +1,7 @@
 {
   "book_id": "ganesha-atharva",
   "content_version": "2026.11.08.1",
-  "content_kit_version": "4.20261224-114818",
+  "content_kit_version": "4.20261230-083632",
   "name": {
     "en": "Gaṇeśātharvaśīrṣam",
     "kn": "ಗಣೇಶ ಅಥರ್ವಶೀರ್ಷ",
@@ -27,8 +27,10 @@
       "id": "sukta-chant",
       "files": [
         "book/ganesha-atharva/experience/sukta-chant/audio.csv",
+        "book/ganesha-atharva/experience/sukta-chant/configuration.json",
         "book/ganesha-atharva/experience/sukta-chant/image.csv"
-      ]
+      ],
+      "configuration": "book/ganesha-atharva/experience/sukta-chant/configuration.json"
     }
   ],
   "runtime_view": {
@@ -65,6 +67,10 @@
     {
       "path": "book/ganesha-atharva/experience/sukta-chant/audio.csv",
       "hash": "ec88337a8e55e2624ec7c021b54842ee9973c214c1a4d826272d6e5fe2d80c8b"
+    },
+    {
+      "path": "book/ganesha-atharva/experience/sukta-chant/configuration.json",
+      "hash": "e9d3834271ae8fff564137487426fd281e0561b5218c4923404616977779922d"
     },
     {
       "path": "book/ganesha-atharva/experience/sukta-chant/image.csv",
@@ -155,5 +161,5 @@
       "hash": "7ecf4993d04b1c99bd792e7aaa41c3ea72ce5aebdaf1d1422e7b30667d680da4"
     }
   ],
-  "updated_at": "2026-11-21T07:39:18.557Z"
+  "updated_at": "2026-12-30T03:04:38.605Z"
 }

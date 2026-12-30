@@ -1,0 +1,105 @@
+{
+  "id": "gita-yoga",
+  "schemaVersion": 1,
+  "verseCollection": "bhagavad-gita",
+  "languages": [
+    "sa",
+    "en",
+    "kn"
+  ],
+  "bindings": {
+    "primary-verse": {
+      "contentType": "verse",
+      "part": "text",
+      "collection": "bhagavad-gita",
+      "followsProfileLanguage": true,
+      "variantPreferences": {
+        "languages": [
+          "any"
+        ]
+      }
+    },
+    "primary-audio": {
+      "contentType": "audio",
+      "part": "recording",
+      "resource": "audio",
+      "collectionField": "audio_collection",
+      "orderField": "audio_order",
+      "followsProfileLanguage": true,
+      "variantPreferences": {
+        "languages": [
+          [
+            "sa",
+            "kn",
+            "en"
+          ],
+          "any"
+        ],
+        "mode": [
+          "learn",
+          "any"
+        ]
+      },
+      "renditionPreferences": {
+        "format": [
+          "ogg",
+          "opus",
+          "mp3"
+        ]
+      }
+    },
+    "chapter-icon": {
+      "contentType": "image",
+      "part": "image",
+      "resource": "images",
+      "collectionField": "chapter_icon_collection",
+      "orderField": "chapter_icon_order",
+      "followsProfileLanguage": false,
+      "variantPreferences": {
+        "languages": [
+          "none",
+          "any"
+        ],
+        "theme": [
+          "any"
+        ]
+      }
+    }
+  },
+  "resources": {
+    "audio": "book/bhagavad-gita/experience/gita-yoga/audio.csv",
+    "images": "book/bhagavad-gita/experience/gita-700/images.csv"
+  },
+  "presentation": {
+    "panels": [
+      {
+        "id": "source",
+        "binding": "source",
+        "fields": [
+          "shloka",
+          "word_by_word"
+        ]
+      },
+      {
+        "id": "primary",
+        "binding": "preferred",
+        "fields": [
+          "transliteration",
+          "meaning",
+          "word_by_word"
+        ],
+        "userSelectable": true
+      },
+      {
+        "id": "secondary",
+        "binding": "alternate",
+        "fields": [
+          "transliteration",
+          "meaning",
+          "word_by_word"
+        ],
+        "userSelectable": true
+      }
+    ]
+  }
+}

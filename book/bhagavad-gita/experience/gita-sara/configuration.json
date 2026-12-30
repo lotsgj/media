@@ -1,0 +1,177 @@
+{
+  "id": "gita-sara",
+  "schemaVersion": 1,
+  "verseCollection": "bhagavad-gita",
+  "languages": [
+    "sa",
+    "en",
+    "kn"
+  ],
+  "bindings": {
+    "primary-verse": {
+      "contentType": "verse",
+      "part": "text",
+      "collection": "bhagavad-gita",
+      "resource": "sequence",
+      "followsProfileLanguage": true,
+      "variantPreferences": {
+        "languages": [
+          "any"
+        ]
+      }
+    },
+    "primary-audio": {
+      "contentType": "audio",
+      "part": "recording",
+      "resource": "audio",
+      "collectionField": "audio_collection",
+      "orderField": "audio_order",
+      "followsProfileLanguage": false,
+      "variantPreferences": {
+        "languages": [
+          [
+            "sa"
+          ],
+          "any"
+        ],
+        "mode": [
+          "chant",
+          "any"
+        ]
+      },
+      "renditionPreferences": {
+        "format": [
+          "mp3",
+          "ogg"
+        ]
+      }
+    },
+    "chapter-icon": {
+      "contentType": "image",
+      "part": "image",
+      "resource": "images",
+      "collectionField": "chapter_icon_collection",
+      "orderField": "chapter_icon_order",
+      "followsProfileLanguage": false,
+      "variantPreferences": {
+        "languages": [
+          "none",
+          "any"
+        ],
+        "theme": [
+          "any"
+        ]
+      }
+    },
+    "illustration": {
+      "contentType": "image",
+      "part": "image",
+      "resource": "illustrations",
+      "collectionField": "image_collection",
+      "orderField": "image_order",
+      "collections": [
+        "gita-sara-illustrations",
+        "gita-sara-default-illustration"
+      ],
+      "followsProfileLanguage": false,
+      "variantPreferences": {
+        "languages": [
+          "none",
+          "any"
+        ],
+        "theme": [
+          "any"
+        ]
+      }
+    },
+    "contemplation": {
+      "contentType": "question",
+      "part": "text",
+      "resource": "contemplations",
+      "collectionField": "text_collection",
+      "orderField": "text_order",
+      "collections": [
+        "gita-sara-contemplations",
+        "gita-sara-default-contemplation"
+      ],
+      "followsProfileLanguage": true,
+      "variantPreferences": {
+        "languages": [
+          "any"
+        ]
+      }
+    },
+    "deck": {
+      "contentType": "deck",
+      "part": "presentation",
+      "resource": "decks",
+      "collectionField": "deck_collection",
+      "orderField": "deck_order",
+      "collections": [
+        "gita-sara-google-decks"
+      ],
+      "followsProfileLanguage": true,
+      "variantPreferences": {
+        "languages": [
+          "any"
+        ]
+      }
+    }
+  },
+  "fallbacks": {
+    "illustration": {
+      "collection": "gita-sara-default-illustration",
+      "sid": "DEFAULT",
+      "order": "1"
+    },
+    "contemplation": {
+      "collection": "gita-sara-default-contemplation",
+      "sid": "DEFAULT",
+      "order": "1"
+    }
+  },
+  "resources": {
+    "sequence": "book/bhagavad-gita/experience/gita-sara/sequence.csv",
+    "audio": "book/bhagavad-gita/experience/gita-sara/audio.csv",
+    "decks": "book/bhagavad-gita/experience/gita-sara/decks.csv",
+    "images": "book/bhagavad-gita/experience/gita-700/images.csv",
+    "illustrations": "book/bhagavad-gita/experience/gita-sara/illustrations.csv",
+    "contemplations": "book/bhagavad-gita/experience/gita-sara/contemplations.csv",
+    "media": "book/bhagavad-gita/experience/gita-sara/media.csv"
+  },
+  "presentation": {
+    "panels": [
+      {
+        "id": "shloka",
+        "binding": "source",
+        "fields": [
+          "shloka"
+        ]
+      },
+      {
+        "id": "transliteration",
+        "binding": "preferred",
+        "fields": [
+          "transliteration"
+        ],
+        "userSelectable": true
+      },
+      {
+        "id": "meaning",
+        "binding": "preferred",
+        "fields": [
+          "meaning"
+        ],
+        "userSelectable": true
+      },
+      {
+        "id": "word",
+        "binding": "preferred",
+        "fields": [
+          "word_by_word"
+        ],
+        "userSelectable": true
+      }
+    ]
+  }
+}

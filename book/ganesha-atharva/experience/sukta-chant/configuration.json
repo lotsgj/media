@@ -1,0 +1,97 @@
+{
+  "id": "sukta-chant",
+  "schemaVersion": 1,
+  "verseCollection": "ganesha-atharva",
+  "languages": [
+    "sa",
+    "en",
+    "kn"
+  ],
+  "bindings": {
+    "primary-verse": {
+      "contentType": "verse",
+      "part": "text",
+      "collection": "$book",
+      "followsProfileLanguage": true,
+      "variantPreferences": {
+        "languages": [
+          "any"
+        ]
+      }
+    },
+    "primary-audio": {
+      "contentType": "audio",
+      "part": "recording",
+      "resource": "audio",
+      "collectionField": "chant_full_sa_collection",
+      "orderField": "chant_full_sa_order",
+      "followsProfileLanguage": false,
+      "variantPreferences": {
+        "languages": [
+          [
+            "sa"
+          ],
+          "any"
+        ],
+        "mode": [
+          "chant",
+          "any"
+        ]
+      },
+      "renditionPreferences": {
+        "format": [
+          "mp3",
+          "ogg"
+        ]
+      }
+    },
+    "chapter-icon": {
+      "contentType": "image",
+      "part": "image",
+      "resource": "images",
+      "collectionField": "chapter_icon_collection",
+      "orderField": "chapter_icon_order",
+      "followsProfileLanguage": false,
+      "variantPreferences": {
+        "languages": [
+          "none",
+          "any"
+        ],
+        "theme": [
+          "any"
+        ]
+      }
+    }
+  },
+  "resources": {
+    "audio": "book/ganesha-atharva/experience/sukta-chant/audio.csv",
+    "images": "book/ganesha-atharva/experience/sukta-chant/image.csv"
+  },
+  "presentation": {
+    "panels": [
+      {
+        "id": "sanskrit",
+        "binding": "source",
+        "fields": [
+          "shloka"
+        ]
+      },
+      {
+        "id": "primary",
+        "binding": "preferred",
+        "fields": [
+          "transliteration"
+        ],
+        "userSelectable": true
+      },
+      {
+        "id": "secondary",
+        "binding": "alternate",
+        "fields": [
+          "transliteration"
+        ],
+        "userSelectable": true
+      }
+    ]
+  }
+}

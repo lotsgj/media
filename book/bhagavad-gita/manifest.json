@@ -1,7 +1,7 @@
 {
   "book_id": "bhagavad-gita",
   "content_version": "2026.11.08.1",
-  "content_kit_version": "4.20261224-114818",
+  "content_kit_version": "4.20261230-083632",
   "name": {
     "en": "Bhagavad Gita",
     "kn": "ಭಗವದ್ಗೀತೆ",
@@ -86,21 +86,26 @@
       "id": "gita-700",
       "files": [
         "book/bhagavad-gita/experience/gita-700/audio.csv",
+        "book/bhagavad-gita/experience/gita-700/configuration.json",
         "book/bhagavad-gita/experience/gita-700/images.csv"
-      ]
+      ],
+      "configuration": "book/bhagavad-gita/experience/gita-700/configuration.json"
     },
     {
       "id": "gita-chant",
       "files": [
         "book/bhagavad-gita/experience/gita-700/audio.csv",
-        "book/bhagavad-gita/experience/gita-700/images.csv"
-      ]
+        "book/bhagavad-gita/experience/gita-700/images.csv",
+        "book/bhagavad-gita/experience/gita-chant/configuration.json"
+      ],
+      "configuration": "book/bhagavad-gita/experience/gita-chant/configuration.json"
     },
     {
       "id": "gita-sara",
       "files": [
         "book/bhagavad-gita/experience/gita-700/images.csv",
         "book/bhagavad-gita/experience/gita-sara/audio.csv",
+        "book/bhagavad-gita/experience/gita-sara/configuration.json",
         "book/bhagavad-gita/experience/gita-sara/contemplations.csv",
         "book/bhagavad-gita/experience/gita-sara/decks.csv",
         "book/bhagavad-gita/experience/gita-sara/groups.csv",
@@ -125,14 +130,17 @@
           "en": "book/bhagavad-gita/experience/gita-sara/groups_en.csv",
           "kn": "book/bhagavad-gita/experience/gita-sara/groups_kn.csv"
         }
-      }
+      },
+      "configuration": "book/bhagavad-gita/experience/gita-sara/configuration.json"
     },
     {
       "id": "gita-yoga",
       "files": [
         "book/bhagavad-gita/experience/gita-700/images.csv",
-        "book/bhagavad-gita/experience/gita-yoga/audio.csv"
-      ]
+        "book/bhagavad-gita/experience/gita-yoga/audio.csv",
+        "book/bhagavad-gita/experience/gita-yoga/configuration.json"
+      ],
+      "configuration": "book/bhagavad-gita/experience/gita-yoga/configuration.json"
     }
   ],
   "runtime_view": {
@@ -4244,12 +4252,24 @@
       "hash": "213c72bc78cb656bcd082bb3b435b9405f384c41d20dde366fc7ee69d06974e1"
     },
     {
+      "path": "book/bhagavad-gita/experience/gita-700/configuration.json",
+      "hash": "8157d0982e1c9efd4376ad77d2cd4faabaee8cc03bf5e6b3836e239ea953a0b1"
+    },
+    {
       "path": "book/bhagavad-gita/experience/gita-700/images.csv",
       "hash": "b0e7ed5dcc5fb8c80868bb6ab36d5db4f7953aa4fe2fa39800891792b3812b5d"
     },
     {
+      "path": "book/bhagavad-gita/experience/gita-chant/configuration.json",
+      "hash": "c9ff022bcdd5e5cb5b789af65cddfb34c51e345bc9993410bf95480b988995ad"
+    },
+    {
       "path": "book/bhagavad-gita/experience/gita-sara/audio.csv",
       "hash": "e4921bb189e1d2baf3a1cf9a2e370e487832d416ff579a3fc5277cd7d1733da0"
+    },
+    {
+      "path": "book/bhagavad-gita/experience/gita-sara/configuration.json",
+      "hash": "c8179d28a5441f8d922c4a8f94269d0854b4486c7934ae8115f3f1dcb117b7c8"
     },
     {
       "path": "book/bhagavad-gita/experience/gita-sara/contemplations.csv",
@@ -4302,6 +4322,10 @@
     {
       "path": "book/bhagavad-gita/experience/gita-yoga/audio.csv",
       "hash": "6b76f95b5dc423cada23f97a5d480c58bf6c1be61bbd9fd206c0779e27a8b0cd"
+    },
+    {
+      "path": "book/bhagavad-gita/experience/gita-yoga/configuration.json",
+      "hash": "20c9ced343b8812f765b0a703a15b87ec80aef668ef20f5a1aafd7db9eda74f6"
     },
     {
       "path": "book/bhagavad-gita/illustration/gita-sara-default-illustration/catalog.csv",
@@ -4704,5 +4728,5 @@
       "hash": "9ada369a333800f601baede350c489cfc851e85a6a5a858fbeff746b06166910"
     }
   ],
-  "updated_at": "2026-12-24T08:15:34.151Z"
+  "updated_at": "2026-12-30T03:04:38.605Z"
 }

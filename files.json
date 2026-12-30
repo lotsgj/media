@@ -1,5 +1,5 @@
 {
-  "content_kit_version": "4.20261224-114818",
+  "content_kit_version": "4.20261230-083632",
   "mount_id": "media",
   "files": [
     {
@@ -9183,6 +9183,15 @@
       "state": "active"
     },
     {
+      "path": "book/bhagavad-gita/experience/gita-700/configuration.json",
+      "media_type": "book",
+      "mime_type": "application/json",
+      "size": 2142,
+      "hash": "8157d0982e1c9efd4376ad77d2cd4faabaee8cc03bf5e6b3836e239ea953a0b1",
+      "contract": "platform-experience-config",
+      "state": "active"
+    },
+    {
       "path": "book/bhagavad-gita/experience/gita-700/images.csv",
       "media_type": "book",
       "mime_type": "text/csv",
@@ -9192,12 +9201,30 @@
       "state": "active"
     },
     {
+      "path": "book/bhagavad-gita/experience/gita-chant/configuration.json",
+      "media_type": "book",
+      "mime_type": "application/json",
+      "size": 2021,
+      "hash": "c9ff022bcdd5e5cb5b789af65cddfb34c51e345bc9993410bf95480b988995ad",
+      "contract": "platform-experience-config",
+      "state": "active"
+    },
+    {
       "path": "book/bhagavad-gita/experience/gita-sara/audio.csv",
       "media_type": "book",
       "mime_type": "text/csv",
       "size": 5306,
       "hash": "e4921bb189e1d2baf3a1cf9a2e370e487832d416ff579a3fc5277cd7d1733da0",
       "contract": "composition",
+      "state": "active"
+    },
+    {
+      "path": "book/bhagavad-gita/experience/gita-sara/configuration.json",
+      "media_type": "book",
+      "mime_type": "application/json",
+      "size": 4107,
+      "hash": "c8179d28a5441f8d922c4a8f94269d0854b4486c7934ae8115f3f1dcb117b7c8",
+      "contract": "platform-experience-config",
       "state": "active"
     },
     {
@@ -9318,6 +9345,15 @@
       "state": "active"
     },
     {
+      "path": "book/bhagavad-gita/experience/gita-yoga/configuration.json",
+      "media_type": "book",
+      "mime_type": "application/json",
+      "size": 2145,
+      "hash": "20c9ced343b8812f765b0a703a15b87ec80aef668ef20f5a1aafd7db9eda74f6",
+      "contract": "platform-experience-config",
+      "state": "active"
+    },
+    {
       "path": "book/bhagavad-gita/illustration/gita-sara-default-illustration/catalog.csv",
       "media_type": "book",
       "mime_type": "text/csv",
@@ -9375,8 +9411,8 @@
       "path": "book/bhagavad-gita/manifest.json",
       "media_type": "book",
       "mime_type": "application/json",
-      "size": 220037,
-      "hash": "bdc85cde9fe95a0e43b934564feac76c18163b4d8ab00859ce90388bcaaaad93",
+      "size": 221337,
+      "hash": "f0273065fe680ad71bb6030dfc7d6a4cdd8e6c461f1310e06f071f6755e32967",
       "contract": "manifest",
       "state": "active"
     },
@@ -9867,6 +9903,15 @@
       "state": "active"
     },
     {
+      "path": "book/ganesha-atharva/experience/sukta-chant/configuration.json",
+      "media_type": "book",
+      "mime_type": "application/json",
+      "size": 1994,
+      "hash": "e9d3834271ae8fff564137487426fd281e0561b5218c4923404616977779922d",
+      "contract": "platform-experience-config",
+      "state": "active"
+    },
+    {
       "path": "book/ganesha-atharva/experience/sukta-chant/image.csv",
       "media_type": "book",
       "mime_type": "text/csv",
@@ -9879,8 +9924,8 @@
       "path": "book/ganesha-atharva/manifest.json",
       "media_type": "book",
       "mime_type": "application/json",
-      "size": 5984,
-      "hash": "85805a8492f23f478e5c1b9101e1a7be8f35f0c7f19760381cf80d0bc1c71eee",
+      "size": 6321,
+      "hash": "100f32e0a0dbbd5b8baf83e024933610d86f5ebec00dcfb965e010f38d93ec4f",
       "contract": "manifest",
       "state": "active"
     },
@@ -10083,6 +10128,15 @@
       "state": "active"
     },
     {
+      "path": "book/purusha-sukta/experience/sukta-chant/configuration.json",
+      "media_type": "book",
+      "mime_type": "application/json",
+      "size": 1988,
+      "hash": "12cf53cce001588127b0879d4d6295f830329b8f3f23e988ce893ef7e2947b7e",
+      "contract": "platform-experience-config",
+      "state": "active"
+    },
+    {
       "path": "book/purusha-sukta/experience/sukta-chant/image.csv",
       "media_type": "book",
       "mime_type": "text/csv",
@@ -10095,8 +10149,8 @@
       "path": "book/purusha-sukta/manifest.json",
       "media_type": "book",
       "mime_type": "application/json",
-      "size": 5862,
-      "hash": "02b0b5750b64217c4f52bd8173ec85c051f5c160ec4960b4ad9440de142ea95f",
+      "size": 6193,
+      "hash": "4b9d55181f434cee05a2d9cdff1d38e1d9b79dc555f301121373baf6344228f2",
       "contract": "manifest",
       "state": "active"
     },
@@ -10929,6 +10983,42 @@
       "state": "active"
     },
     {
+      "path": "registry/book-experiences.csv",
+      "media_type": "registry",
+      "mime_type": "text/csv",
+      "size": 294,
+      "hash": "e11fc908417e446be4336dca6cf4413c5b08ef260e8d9e52dba28c8b139cd473",
+      "contract": "platform-book-experiences",
+      "state": "active"
+    },
+    {
+      "path": "registry/books_en.csv",
+      "media_type": "registry",
+      "mime_type": "text/csv",
+      "size": 144,
+      "hash": "c0ea9c96f7d84857837b7ed791a35d33ab2d7be4f9e23d3c48b10be9e02f98b2",
+      "contract": "platform-book-names",
+      "state": "active"
+    },
+    {
+      "path": "registry/books_kn.csv",
+      "media_type": "registry",
+      "mime_type": "text/csv",
+      "size": 190,
+      "hash": "492ee44fc7669d02d9597b53e5dfd504a9d839df737a296d23443b51ad3f81d6",
+      "contract": "platform-book-names",
+      "state": "active"
+    },
+    {
+      "path": "registry/books_sa.csv",
+      "media_type": "registry",
+      "mime_type": "text/csv",
+      "size": 200,
+      "hash": "1366969e9d11b2ce15e7f176a02ee46bc2f3df61694ae0f20e33181a20236739",
+      "contract": "platform-book-names",
+      "state": "active"
+    },
+    {
       "path": "registry/contributors.csv",
       "media_type": "registry",
       "mime_type": "text/csv",
@@ -10947,12 +11037,66 @@
       "state": "active"
     },
     {
+      "path": "registry/experiences_en.csv",
+      "media_type": "registry",
+      "mime_type": "text/csv",
+      "size": 1612,
+      "hash": "b451666302330d0a361a7bbf8d77cd8f9f30fa931df608aafd4fa589d26268de",
+      "contract": "platform-experience-names",
+      "state": "active"
+    },
+    {
+      "path": "registry/experiences_kn.csv",
+      "media_type": "registry",
+      "mime_type": "text/csv",
+      "size": 3260,
+      "hash": "fac37ed68cb00b116a3db4a3e3f946254305a559f2441b6613b938dc36c2e949",
+      "contract": "platform-experience-names",
+      "state": "active"
+    },
+    {
       "path": "registry/languages.csv",
       "media_type": "registry",
       "mime_type": "text/csv",
       "size": 155,
       "hash": "b4d5ab7c9e08bcd88d59d26f69e9db3f2098373576195d9ccb3f6fbe6c14fa16",
       "contract": "ck4-languages-registry",
+      "state": "active"
+    },
+    {
+      "path": "registry/product-books.csv",
+      "media_type": "registry",
+      "mime_type": "text/csv",
+      "size": 124,
+      "hash": "ba1b3b726bc6a2ec78bfb8ff4f6156aca06374f03c261bd169672e57096790cf",
+      "contract": "platform-product-books",
+      "state": "active"
+    },
+    {
+      "path": "registry/products.csv",
+      "media_type": "registry",
+      "mime_type": "text/csv",
+      "size": 321,
+      "hash": "eeed34be6e27c0c317737cb3e88d041a2371a8a0cbddf9e8d7323ebfb4692d82",
+      "contract": "platform-products",
+      "state": "active"
+    },
+    {
+      "path": "registry/products_en.csv",
+      "media_type": "registry",
+      "mime_type": "text/csv",
+      "size": 173,
+      "hash": "2c6eefe0d7fbce830e92d7c54f70e174f2e5d6cc1ce532bd32e2a8b5fb131a04",
+      "contract": "platform-product-names",
+      "state": "active"
+    },
+    {
+      "path": "registry/products_kn.csv",
+      "media_type": "registry",
+      "mime_type": "text/csv",
+      "size": 360,
+      "hash": "55db281b1a87a020b04765ae972f442dbfd6d190794225a7f116834445f3aeef",
+      "contract": "platform-product-names",
       "state": "active"
     },
     {

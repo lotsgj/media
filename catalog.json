@@ -1,6 +1,6 @@
 {
   "content_version": "2026.11.08.1",
-  "updated_at": "2026-12-24T08:15:34.151Z",
+  "updated_at": "2026-12-30T03:04:38.605Z",
   "mounts": [
     {
       "mount_id": "media",
@@ -10,7 +10,7 @@
         {
           "id": "all",
           "path": "files.json",
-          "hash": "45618a6760ba4beab3030464c7aa14e86418a117c0b39269cba1ef3ee14d5e28"
+          "hash": "d1403673cbc6772a0fff6ff175fb46486340f62f5545bcdee4020aa6b3246b2c"
         }
       ]
     }
@@ -19,17 +19,17 @@
     {
       "book_id": "bhagavad-gita",
       "manifest": "book/bhagavad-gita/manifest.json",
-      "manifest_hash": "bdc85cde9fe95a0e43b934564feac76c18163b4d8ab00859ce90388bcaaaad93"
+      "manifest_hash": "f0273065fe680ad71bb6030dfc7d6a4cdd8e6c461f1310e06f071f6755e32967"
     },
     {
       "book_id": "ganesha-atharva",
       "manifest": "book/ganesha-atharva/manifest.json",
-      "manifest_hash": "85805a8492f23f478e5c1b9101e1a7be8f35f0c7f19760381cf80d0bc1c71eee"
+      "manifest_hash": "100f32e0a0dbbd5b8baf83e024933610d86f5ebec00dcfb965e010f38d93ec4f"
     },
     {
       "book_id": "purusha-sukta",
       "manifest": "book/purusha-sukta/manifest.json",
-      "manifest_hash": "02b0b5750b64217c4f52bd8173ec85c051f5c160ec4960b4ad9440de142ea95f"
+      "manifest_hash": "4b9d55181f434cee05a2d9cdff1d38e1d9b79dc555f301121373baf6344228f2"
     }
   ],
   "registries": {
@@ -37,6 +37,55 @@
     "contributors": "registry/contributors.csv",
     "cue_purposes": "registry/cue-purposes.csv"
   },
-  "content_kit_version": "4.20261224-114818",
+  "product_config": {
+    "schema_version": 1,
+    "products": {
+      "path": "registry/products.csv",
+      "hash": "eeed34be6e27c0c317737cb3e88d041a2371a8a0cbddf9e8d7323ebfb4692d82"
+    },
+    "product_books": {
+      "path": "registry/product-books.csv",
+      "hash": "ba1b3b726bc6a2ec78bfb8ff4f6156aca06374f03c261bd169672e57096790cf"
+    },
+    "book_experiences": {
+      "path": "registry/book-experiences.csv",
+      "hash": "e11fc908417e446be4336dca6cf4413c5b08ef260e8d9e52dba28c8b139cd473"
+    },
+    "product_names": {
+      "en": {
+        "path": "registry/products_en.csv",
+        "hash": "2c6eefe0d7fbce830e92d7c54f70e174f2e5d6cc1ce532bd32e2a8b5fb131a04"
+      },
+      "kn": {
+        "path": "registry/products_kn.csv",
+        "hash": "55db281b1a87a020b04765ae972f442dbfd6d190794225a7f116834445f3aeef"
+      }
+    },
+    "book_names": {
+      "en": {
+        "path": "registry/books_en.csv",
+        "hash": "c0ea9c96f7d84857837b7ed791a35d33ab2d7be4f9e23d3c48b10be9e02f98b2"
+      },
+      "kn": {
+        "path": "registry/books_kn.csv",
+        "hash": "492ee44fc7669d02d9597b53e5dfd504a9d839df737a296d23443b51ad3f81d6"
+      },
+      "sa": {
+        "path": "registry/books_sa.csv",
+        "hash": "1366969e9d11b2ce15e7f176a02ee46bc2f3df61694ae0f20e33181a20236739"
+      }
+    },
+    "experience_names": {
+      "en": {
+        "path": "registry/experiences_en.csv",
+        "hash": "b451666302330d0a361a7bbf8d77cd8f9f30fa931df608aafd4fa589d26268de"
+      },
+      "kn": {
+        "path": "registry/experiences_kn.csv",
+        "hash": "fac37ed68cb00b116a3db4a3e3f946254305a559f2441b6613b938dc36c2e949"
+      }
+    }
+  },
+  "content_kit_version": "4.20261230-083632",
   "minimum_kit_version": "4.20261224-114818"
 }
