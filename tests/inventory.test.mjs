@@ -56,6 +56,41 @@ test('a build keeps the minimum Kit version in catalog.json, and rejects one it 
   await assert.rejects(build(missing), /minimum_kit_version/);
 });
 
+test('product, book and experience registries map to the kit platform contracts', async () => {
+  const expected = {
+    'registry/products.csv': 'platform-products',
+    'registry/product-books.csv': 'platform-product-books',
+    'registry/book-experiences.csv': 'platform-book-experiences',
+    'registry/products_en.csv': 'platform-product-names',
+    'registry/books_sa.csv': 'platform-book-names',
+    'registry/experiences_kn.csv': 'platform-experience-names',
+    'book/bhagavad-gita/experience/gita-sara/configuration.json': 'platform-experience-config'
+  };
+  const { describe } = await import('../../mygita-app/engine/js/content-kit.js');
+  for (const [path, contract] of Object.entries(expected)) {
+    assert.equal(inventory.contractFor(path), contract);
+    assert.ok(describe().contracts[contract], `the kit knows ${contract}`);
+  }
+  for (const path of ['registry/shelves.csv', 'registry/products.json', 'registry/sub/products.csv', 'book/bhagavad-gita/configuration.json', 'book/bhagavad-gita/experience/gita-sara/settings.json']) assert.throws(() => inventory.contractFor(path), /explicit contract/, path);
+});
+
+test('product_config hashes in catalog.json follow the registry files', async () => {
+  const folder = nodeFolder(root);
+  const committed = JSON.parse(await readFile(new URL('../catalog.json', import.meta.url), 'utf8'));
+  // contributors.csv stands in for a registry file, so this test does not depend on which names are published.
+  const edited = 'registry/contributors.csv';
+  const changedBytes = Buffer.concat([await folder.read(edited), Buffer.from('\n')]);
+  const build = (path) => {
+    const catalog = { ...committed, product_config: { schema_version: 1, products: { path, hash: '' }, product_names: { en: { path, hash: '' } } } };
+    const read = async (file) => (file === 'catalog.json' ? Buffer.from(JSON.stringify(catalog)) : file === edited ? changedBytes : folder.read(file));
+    return inventory.build({ kitVersion, ...folder, read, sha256, reuseHashes: true, changed: new Set([edited]) });
+  };
+  const config = JSON.parse((await build(edited)).writes.get('catalog.json')).product_config;
+  const hash = await sha256(changedBytes);
+  assert.deepEqual(config, { schema_version: 1, products: { path: edited, hash }, product_names: { en: { path: edited, hash } } });
+  await assert.rejects(build('registry/missing.csv'), /registry\/missing\.csv, which is not in the media folder/);
+});
+
 test('which files belong to the inventory', () => {
   assert.equal(inventory.includes('audio/bhagavad-gita/x.mp3'), true);
   assert.equal(inventory.includes('image/profile/acharya/GJ-09VX-E4D8-1.webp'), true);

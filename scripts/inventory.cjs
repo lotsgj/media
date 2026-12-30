@@ -50,6 +50,12 @@
     if (/^registry\/contributors\.csv$/.test(logical)) return 'ck4-contributors-registry';
     if (/^registry\/cue-purposes\.csv$/.test(logical)) return 'ck4-cue-purposes-registry';
     if (/^registry\/languages\.csv$/.test(logical)) return 'ck4-languages-registry';
+    // Products, their books and experiences (S-25): root registries, names per language, and one configuration per book's experience.
+    const platform = /^registry\/(products|product-books|book-experiences)\.csv$/.exec(logical);
+    if (platform) return `platform-${platform[1]}`;
+    const names = /^registry\/(product|book|experience)s_[a-z-]+\.csv$/.exec(logical);
+    if (names) return `platform-${names[1]}-names`;
+    if (/^book\/[^/]+\/experience\/[^/]+\/configuration\.json$/.test(logical)) return 'platform-experience-config';
     if (previousContracts.has(logical)) return previousContracts.get(logical);
     if (!/\.(?:csv|json)$/i.test(logical)) return 'asset';
     throw new Error(`New structured file ${logical} requires an explicit contract entry before inventory generation.`);
@@ -134,6 +140,14 @@
       local: 'media',
       inventories: [{ id: 'all', path: 'files.json', hash: inventoryHash }]
     }];
+    // Each { path, hash } in product_config, so the app can read these registries without files.json.
+    async function refreshHashes(value) {
+      if (!value || typeof value !== 'object') return;
+      if (!value.path) { for (const entry of Object.values(value)) await refreshHashes(entry); return; }
+      if (!sizes.has(value.path)) throw new Error(`catalog.json product_config names ${value.path}, which is not in the media folder.`);
+      value.hash = await hashOf(value.path);
+    }
+    await refreshHashes(catalog.product_config);
     const catalogHash = await write('catalog.json', `${JSON.stringify(catalog, null, 2)}\n`);
     writes.set('media.ver', `${catalogHash} ${kitVersion}\n`);
     return { writes, count: files.length };
