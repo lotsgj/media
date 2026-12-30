@@ -11049,8 +11049,8 @@
       "path": "registry/experiences_kn.csv",
       "media_type": "registry",
       "mime_type": "text/csv",
-      "size": 3260,
-      "hash": "fac37ed68cb00b116a3db4a3e3f946254305a559f2441b6613b938dc36c2e949",
+      "size": 3392,
+      "hash": "7e332669cf22aa7ad96ba7cbfe6650a61d0c23ca8dcb068fd88149c2f4a047ee",
       "contract": "platform-experience-names",
       "state": "active"
     },
@@ -11094,8 +11094,8 @@
       "path": "registry/products_kn.csv",
       "media_type": "registry",
       "mime_type": "text/csv",
-      "size": 360,
-      "hash": "55db281b1a87a020b04765ae972f442dbfd6d190794225a7f116834445f3aeef",
+      "size": 381,
+      "hash": "bcaba023c0db9d351dda1361a6d5859ca0487e180fae8090b9e13c5085f4581a",
       "contract": "platform-product-names",
       "state": "active"
     },

@@ -10,7 +10,7 @@
         {
           "id": "all",
           "path": "files.json",
-          "hash": "d1403673cbc6772a0fff6ff175fb46486340f62f5545bcdee4020aa6b3246b2c"
+          "hash": "febe86d3ed12f0b5948e911236c72893bf049d601af42782e598f6f359589bf2"
         }
       ]
     }
@@ -58,7 +58,7 @@
       },
       "kn": {
         "path": "registry/products_kn.csv",
-        "hash": "55db281b1a87a020b04765ae972f442dbfd6d190794225a7f116834445f3aeef"
+        "hash": "bcaba023c0db9d351dda1361a6d5859ca0487e180fae8090b9e13c5085f4581a"
       }
     },
     "book_names": {
@@ -82,7 +82,7 @@
       },
       "kn": {
         "path": "registry/experiences_kn.csv",
-        "hash": "fac37ed68cb00b116a3db4a3e3f946254305a559f2441b6613b938dc36c2e949"
+        "hash": "7e332669cf22aa7ad96ba7cbfe6650a61d0c23ca8dcb068fd88149c2f4a047ee"
       }
     }
   },
