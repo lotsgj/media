@@ -8,7 +8,9 @@ test('the portable media root and every declared book validate', async () => {
   assert.match(output, /Validated Content-Kit 4\.\d{8}-\d{6}/);
   const catalog = JSON.parse(await readFile('catalog.json', 'utf8'));
   assert.match(catalog.content_kit_version, /^4\.\d{8}-\d{6}$/);
-  assert.equal(catalog.minimum_kit_version, catalog.content_kit_version);
+  // The minimum is set by hand (see README) and may be older than the Kit that built the inventory, never newer.
+  assert.match(catalog.minimum_kit_version, /^4\.\d{8}-\d{6}$/);
+  assert.ok(catalog.minimum_kit_version <= catalog.content_kit_version);
   assert.equal(catalog.mounts.length, 1);
   assert.equal(catalog.mounts[0].prefixes, undefined);
   assert.equal(catalog.mounts[0].inventories.length, 1);

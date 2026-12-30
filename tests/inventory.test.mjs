@@ -39,6 +39,23 @@ test('reusing recorded hashes gives the same inventory, and changed files are al
   assert.equal(entry.hash, await sha256(changedBytes));
 });
 
+test('a build keeps the minimum Kit version in catalog.json, and rejects one it cannot use', async () => {
+  const folder = nodeFolder(root);
+  const committed = JSON.parse(await readFile(new URL('../catalog.json', import.meta.url), 'utf8'));
+  const build = (catalog, version = kitVersion) => inventory.build({ kitVersion: version, ...folder, read: async (path) => (path === 'catalog.json' ? Buffer.from(JSON.stringify(catalog)) : folder.read(path)), sha256, reuseHashes: true });
+
+  // A newer Kit is recorded, but it does not make installed apps update.
+  const newer = '4.20991231-000000';
+  const catalog = JSON.parse((await build(committed, newer)).writes.get('catalog.json'));
+  assert.equal(catalog.content_kit_version, newer);
+  assert.equal(catalog.minimum_kit_version, committed.minimum_kit_version);
+
+  await assert.rejects(build({ ...committed, minimum_kit_version: newer }), /newer than the Content-Kit in use/);
+  await assert.rejects(build({ ...committed, minimum_kit_version: 'latest' }), /minimum_kit_version/);
+  const { minimum_kit_version: _, ...missing } = committed;
+  await assert.rejects(build(missing), /minimum_kit_version/);
+});
+
 test('which files belong to the inventory', () => {
   assert.equal(inventory.includes('audio/bhagavad-gita/x.mp3'), true);
   assert.equal(inventory.includes('image/profile/acharya/GJ-09VX-E4D8-1.webp'), true);

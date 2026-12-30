@@ -96,6 +96,10 @@
     }
 
     const catalog = JSON.parse(decoder.decode(await read('catalog.json')));
+    // minimum_kit_version makes older installed apps update, so it is raised by hand in catalog.json, never by a build.
+    const minimum = catalog.minimum_kit_version;
+    if (!/^4\.\d{8}-\d{6}$/.test(minimum || '')) throw new Error(`catalog.json needs a valid minimum_kit_version, not ${minimum || '(empty)'}.`);
+    if (minimum > kitVersion) throw new Error(`catalog.json minimum_kit_version ${minimum} is newer than the Content-Kit in use, ${kitVersion}.`);
     for (const book of catalog.books) {
       const manifest = JSON.parse(decoder.decode(await read(book.manifest)));
       delete manifest.schema_version;
@@ -123,7 +127,6 @@
     const inventoryHash = await write('files.json', `${JSON.stringify({ content_kit_version: kitVersion, mount_id: 'media', files }, null, 2)}\n`);
 
     catalog.content_kit_version = kitVersion;
-    catalog.minimum_kit_version = kitVersion;
     delete catalog.schema_version;
     catalog.mounts = [{
       mount_id: 'media',
