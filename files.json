@@ -11337,8 +11337,8 @@
       "path": "registry/book-experiences.csv",
       "media_type": "registry",
       "mime_type": "text/csv",
-      "size": 294,
-      "hash": "e11fc908417e446be4336dca6cf4413c5b08ef260e8d9e52dba28c8b139cd473",
+      "size": 476,
+      "hash": "6fbdfb8f097445be2e44be58fe68134f74434ddcdb5527d2e19a864602d2a279",
       "contract": "platform-book-experiences",
       "state": "active"
     },
@@ -11412,6 +11412,15 @@
       "size": 155,
       "hash": "b4d5ab7c9e08bcd88d59d26f69e9db3f2098373576195d9ccb3f6fbe6c14fa16",
       "contract": "ck4-languages-registry",
+      "state": "active"
+    },
+    {
+      "path": "registry/product-book-experiences.csv",
+      "media_type": "registry",
+      "mime_type": "text/csv",
+      "size": 289,
+      "hash": "26026e168868dc9fb63c1e60162b402d7a3a42368ed9fe52b6f2b17d2519dd1e",
+      "contract": "platform-product-book-experiences",
       "state": "active"
     },
     {

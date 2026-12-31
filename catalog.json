@@ -10,7 +10,7 @@
         {
           "id": "all",
           "path": "files.json",
-          "hash": "2140ce91984e9c7e8969abca4a1507721b8c30a54396dd8d44f470925edc9cba"
+          "hash": "70fb96343a923814eeae58ff33e2fe5e65754e94d53f29beb4a70956f0c7a00e"
         }
       ]
     }
@@ -38,7 +38,7 @@
     "cue_purposes": "registry/cue-purposes.csv"
   },
   "product_config": {
-    "schema_version": 1,
+    "schema_version": 2,
     "products": {
       "path": "registry/products.csv",
       "hash": "eeed34be6e27c0c317737cb3e88d041a2371a8a0cbddf9e8d7323ebfb4692d82"
@@ -49,7 +49,7 @@
     },
     "book_experiences": {
       "path": "registry/book-experiences.csv",
-      "hash": "e11fc908417e446be4336dca6cf4413c5b08ef260e8d9e52dba28c8b139cd473"
+      "hash": "6fbdfb8f097445be2e44be58fe68134f74434ddcdb5527d2e19a864602d2a279"
     },
     "product_names": {
       "en": {
@@ -84,6 +84,15 @@
         "path": "registry/experiences_kn.csv",
         "hash": "266cb5891ef5f09d57a680627d148e0f35a00d3db8c1b7fed2754c0d06ea4229"
       }
+    },
+    "product_book_experiences": {
+      "path": "registry/product-book-experiences.csv",
+      "hash": "26026e168868dc9fb63c1e60162b402d7a3a42368ed9fe52b6f2b17d2519dd1e"
+    },
+    "card_image_hashes": {
+      "image/bhagavad-gita/experience-card/gita-700.webp": "33905ac192145eeaefa5fd388a96d6d5c1ad0cf84260a5f621bc0ce5a60c85d7",
+      "image/bhagavad-gita/experience-card/gita-sara.webp": "fe53ec9d3f3100bb09a0c78239c6b0877b0fe912f3a7dca0d4d19f6fa8a7b742",
+      "image/bhagavad-gita/experience-card/gita-yoga.webp": "a1db00b13b816dab1ffda999f988eb8bb9ffaea3eba3f8ff0cef1a869486c3d6"
     }
   },
   "content_kit_version": "4.20261230-175637",
