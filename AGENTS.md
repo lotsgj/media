@@ -4,7 +4,12 @@ The portable content root for MyGita, served at `https://media.gitajyoti.org/`. 
 
 ## Ownership
 - Claude owns `media` (content, registries, manifests, inventories, scripts, tests, publishing).
-- If you are Codex: do not edit this repo; hand media changes to Claude through the user.
+- If you are Codex: do not edit this repo; hand media changes to Claude through the user. One exception, for verse pictures:
+  - You may add new pictures to `image/bhagavad-gita/gita-sara/illustration/`, each made from its brief in
+    `docs/gita-sara-illustration-briefs/` and saved under the exact file name, size and format the brief gives.
+  - Save only finished pictures there. Do not overwrite or delete a file, change anything else, list pictures or commit.
+  - Where a brief needs real teachers, use the photographs the user gives you; never invent a face.
+  - Claude checks, lists and commits them. If a brief's status says "Redo", ask the user before replacing its picture.
 
 ## Workflow
 1. Approval first: propose the change and wait for the user's explicit yes. Reading, analysing and running tests need no approval.

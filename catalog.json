@@ -10,7 +10,7 @@
         {
           "id": "all",
           "path": "files.json",
-          "hash": "70fb96343a923814eeae58ff33e2fe5e65754e94d53f29beb4a70956f0c7a00e"
+          "hash": "a8eda151a9f31712cf1ead2be9ce6bb395521dd19c7550db3b991bda372a2118"
         }
       ]
     }
@@ -87,7 +87,7 @@
     },
     "product_book_experiences": {
       "path": "registry/product-book-experiences.csv",
-      "hash": "26026e168868dc9fb63c1e60162b402d7a3a42368ed9fe52b6f2b17d2519dd1e"
+      "hash": "92e2a3ec667477c277d146b23ea703a66f59d7b0912b1e7b9b280d0e5245d6bf"
     },
     "card_image_hashes": {
       "image/bhagavad-gita/experience-card/gita-700.webp": "33905ac192145eeaefa5fd388a96d6d5c1ad0cf84260a5f621bc0ce5a60c85d7",

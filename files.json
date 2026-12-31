@@ -10641,6 +10641,15 @@
       "state": "active"
     },
     {
+      "path": "docs/gita-sara-illustration-briefs/4.13.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 6182,
+      "hash": "65981cb8e25854b40da0463369012fa1a58dd193e8b1c9b09503bb1d36b4a0ac",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
       "path": "docs/gita-sara-illustration-briefs/4.2.md",
       "media_type": "docs",
       "mime_type": "text/markdown",
@@ -10655,6 +10664,15 @@
       "mime_type": "text/markdown",
       "size": 6312,
       "hash": "6a4e81df0d44f2c7532ba2f472fd3e750c6b7ac70014265b4f9b0ce6d92f5567",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/4.34.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 7494,
+      "hash": "61e7928279d0b987781ec5de7bf7efae52b0cf2f48e45e18de3b633d6f2b8cb3",
       "contract": "asset",
       "state": "active"
     },
@@ -10691,6 +10709,150 @@
       "mime_type": "text/markdown",
       "size": 6031,
       "hash": "dda36a3e46fbaa71c51d5150ba76f71dc6d22792092a2e0784d51a0bd5c1b51e",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/5.18.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 5794,
+      "hash": "295d7244135e37564a1a62a9c464c880fbfd1e26a53bcfb7f23b77467caf4e51",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/5.22.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 6167,
+      "hash": "e9cd636691259b070349ac70ed59749c9bdc5b4a91658cf684f357d403dfb4d0",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/5.29.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 6529,
+      "hash": "c38b2171e3f60190aa3c23671c703d829ec7bf31a2ecf92da2b63b09d91635a5",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/6.1.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 6147,
+      "hash": "1907f5cb7bdb1e57e1b13a2f1148c364fb1b6e0b7fbbdd30d42e0b8c72b3804b",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/6.10.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 5937,
+      "hash": "aea0b34636b258059fe7b879b858b3aa741cafa692e5c54ab11b0c65d53c6480",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/6.15.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 5774,
+      "hash": "333d41f1b1bba4492f20a2c6a38fdbc32bd52010da4752f122d64d32cd2dba88",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/6.17.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 5805,
+      "hash": "cedf1e70e4509b321dd84c1df38d617f854e7bc97e81fb9b17e7ba1314087728",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/6.3.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 6080,
+      "hash": "1e3f1c9460e596c36f628dee3c54098eb87c3d5886267511b211a108d9c2faeb",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/6.41.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 6611,
+      "hash": "b3b082ae2f754e88963e7c0c58411a8e4d8e0ff0de17e334d193243b3c544ac7",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/6.47.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 6388,
+      "hash": "6e24cf53384bcb91cc2ab6ccdd01d694fb3a612c848ceaabc444ddbd65188a6e",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/6.5.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 5603,
+      "hash": "d848e7bad06d85c1a9dfe9eddd2723d78e1eeb16c4c5c8c347284eb25f6fce6c",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/7.14.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 6735,
+      "hash": "be6e0ee211d78d039976bfc7121f57a1afb9e1fb546f2e935f245a6b2d733023",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/7.3.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 7736,
+      "hash": "c4641ca7aa77483c0497bc168cd8d7f2b43e9b9a144ec9c5c8fd801cc78b7592",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/7.4.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 6143,
+      "hash": "7112252c9c4a4cc986a509bec5f1ea70d11ff6eb6439bb30ef1feebce572dfa6",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/7.5.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 6224,
+      "hash": "b8aa5ed11acddd74a6e8a347151f57193a40303c45533f0640cf657680c3b917",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/7.7.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 5973,
+      "hash": "f57aca241aeb54f944f3969de48baf27c14fa10c81068e7c7ef285f05272b84a",
       "contract": "asset",
       "state": "active"
     },
@@ -11418,8 +11580,8 @@
       "path": "registry/product-book-experiences.csv",
       "media_type": "registry",
       "mime_type": "text/csv",
-      "size": 289,
-      "hash": "26026e168868dc9fb63c1e60162b402d7a3a42368ed9fe52b6f2b17d2519dd1e",
+      "size": 290,
+      "hash": "92e2a3ec667477c277d146b23ea703a66f59d7b0912b1e7b9b280d0e5245d6bf",
       "contract": "platform-product-book-experiences",
       "state": "active"
     },

@@ -1,6 +1,6 @@
 product_id#book_id#experience_id#enabled
 bhagavad-gita#bhagavad-gita#gita-chant#true
-bhagavad-gita#bhagavad-gita#gita-yoga#true
+bhagavad-gita#bhagavad-gita#gita-yoga#false
 bhagavad-gita#bhagavad-gita#gita-sara#true
 bhagavad-gita#bhagavad-gita#gita-700#true
 sukta#ganesha-atharva#sukta-chant#true
