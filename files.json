@@ -10614,6 +10614,87 @@
       "state": "active"
     },
     {
+      "path": "docs/gita-sara-illustration-briefs/4.1.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 8247,
+      "hash": "7fbcd690c9c1a92129e08d343e5a1b0a3733b18e8acb73f1ba33f0d52fb5a024",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/4.10.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 8804,
+      "hash": "389dc4bbad1b861d0641e8a03a7c49332fcf7a0811768b28ed5c0156108ecf27",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/4.11.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 6248,
+      "hash": "34f1e911dbc3b0bd1d85afe1409af088128c39e93d3b214826a61a1c2696ace4",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/4.2.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 6301,
+      "hash": "159647bb9361fa49fbecf1ae7264cf3e22010006857e32a2e2b6e05230dd48f8",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/4.3.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 6312,
+      "hash": "6a4e81df0d44f2c7532ba2f472fd3e750c6b7ac70014265b4f9b0ce6d92f5567",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/4.6.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 6289,
+      "hash": "dc565e2147328df2b6af70b97f32626ca47f30e3c37af159855565fcf914cc48",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/4.7.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 6357,
+      "hash": "86f2001397de73d08bdadc4df16f2661be51925fae4c31b872047e2998c534bc",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/4.8.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 6288,
+      "hash": "d420599fc6c75dad357790a8a63ff74aa30eb2e0d1037a554e15eed3721ef216",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/4.9.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 6031,
+      "hash": "dda36a3e46fbaa71c51d5150ba76f71dc6d22792092a2e0784d51a0bd5c1b51e",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
       "path": "docs/gita-sara-illustration-briefs/A.1.md",
       "media_type": "docs",
       "mime_type": "text/markdown",
