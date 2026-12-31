@@ -51,7 +51,7 @@
     if (/^registry\/cue-purposes\.csv$/.test(logical)) return 'ck4-cue-purposes-registry';
     if (/^registry\/languages\.csv$/.test(logical)) return 'ck4-languages-registry';
     // Products, their books and experiences (S-25): root registries, names per language, and one configuration per book's experience.
-    const platform = /^registry\/(products|product-books|book-experiences)\.csv$/.exec(logical);
+    const platform = /^registry\/(products|product-books|book-experiences|product-book-experiences)\.csv$/.exec(logical);
     if (platform) return `platform-${platform[1]}`;
     const names = /^registry\/(product|book|experience)s_[a-z-]+\.csv$/.exec(logical);
     if (names) return `platform-${names[1]}-names`;
@@ -142,12 +142,24 @@
     }];
     // Each { path, hash } in product_config, so the app can read these registries without files.json.
     async function refreshHashes(value) {
-      if (!value || typeof value !== 'object') return;
+      if (!value || typeof value !== 'object' || value === catalog.product_config.card_image_hashes) return;
       if (!value.path) { for (const entry of Object.values(value)) await refreshHashes(entry); return; }
       if (!sizes.has(value.path)) throw new Error(`catalog.json product_config names ${value.path}, which is not in the media folder.`);
       value.hash = await hashOf(value.path);
     }
     await refreshHashes(catalog.product_config);
+    // Configuration 2: the hash of each picture on an experience's card, so the app fetches a changed one again.
+    if (catalog.product_config?.schema_version === 2) {
+      const registry = catalog.product_config.book_experiences.path;
+      const [header, ...rows] = decoder.decode(await read(registry)).trimEnd().split(/\r?\n/).map((line) => line.split('#'));
+      const column = header.indexOf('card_image_url');
+      const hashes = {};
+      for (const picture of [...new Set(rows.map((row) => row[column]).filter(Boolean))].sort()) {
+        if (!sizes.has(picture)) throw new Error(`${registry} names ${picture}, which is not in the media folder.`);
+        hashes[picture] = await hashOf(picture);
+      }
+      catalog.product_config.card_image_hashes = hashes;
+    }
     const catalogHash = await write('catalog.json', `${JSON.stringify(catalog, null, 2)}\n`);
     writes.set('media.ver', `${catalogHash} ${kitVersion}\n`);
     return { writes, count: files.length };

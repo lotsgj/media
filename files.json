@@ -1,5 +1,5 @@
 {
-  "content_kit_version": "4.20261230-083632",
+  "content_kit_version": "4.20261230-175637",
   "mount_id": "media",
   "files": [
     {
@@ -9412,7 +9412,7 @@
       "media_type": "book",
       "mime_type": "application/json",
       "size": 221337,
-      "hash": "f0273065fe680ad71bb6030dfc7d6a4cdd8e6c461f1310e06f071f6755e32967",
+      "hash": "f33215b0dbb7ae5ceae0142b5049a6436fffab7e37e14ced602f665b560b0af4",
       "contract": "manifest",
       "state": "active"
     },
@@ -9925,7 +9925,7 @@
       "media_type": "book",
       "mime_type": "application/json",
       "size": 6321,
-      "hash": "100f32e0a0dbbd5b8baf83e024933610d86f5ebec00dcfb965e010f38d93ec4f",
+      "hash": "f7530e2760e30670aaadfb8c5408e62d5ac96c8aa3a2c8fa499c3b385875fed6",
       "contract": "manifest",
       "state": "active"
     },
@@ -10150,7 +10150,7 @@
       "media_type": "book",
       "mime_type": "application/json",
       "size": 6193,
-      "hash": "4b9d55181f434cee05a2d9cdff1d38e1d9b79dc555f301121373baf6344228f2",
+      "hash": "21c936ebd447f65b9ec18608468ab4da5cec082a1145a95295fae2baac69357a",
       "contract": "manifest",
       "state": "active"
     },
@@ -11024,6 +11024,33 @@
       "mime_type": "image/svg+xml",
       "size": 392,
       "hash": "7585b6a0c2eed15d7a2daf94c10ae92337261e48031b00831b2ee40daa202ced",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "image/bhagavad-gita/experience-card/gita-700.webp",
+      "media_type": "image",
+      "mime_type": "image/webp",
+      "size": 203402,
+      "hash": "33905ac192145eeaefa5fd388a96d6d5c1ad0cf84260a5f621bc0ce5a60c85d7",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "image/bhagavad-gita/experience-card/gita-sara.webp",
+      "media_type": "image",
+      "mime_type": "image/webp",
+      "size": 173222,
+      "hash": "fe53ec9d3f3100bb09a0c78239c6b0877b0fe912f3a7dca0d4d19f6fa8a7b742",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "image/bhagavad-gita/experience-card/gita-yoga.webp",
+      "media_type": "image",
+      "mime_type": "image/webp",
+      "size": 126580,
+      "hash": "a1db00b13b816dab1ffda999f988eb8bb9ffaea3eba3f8ff0cef1a869486c3d6",
       "contract": "asset",
       "state": "active"
     },

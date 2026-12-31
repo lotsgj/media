@@ -1,5 +1,5 @@
-// Products, their books and experiences (S-25 stage A). Readers still see MyGita's own settings, so everything here
-// except the names must match them; stage B makes this configuration the one readers see.
+// Products, their books and experiences (S-25). In configuration 1 readers still see MyGita's own settings, so everything
+// here except the names must match them. Configuration 2 is what readers see, and editors change it in Media Admin.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
@@ -28,10 +28,11 @@ test('the product configuration is declared and the kit finds no problem in it',
   assert.ok(config, 'catalog.json declares product_config');
   assert.deepEqual(media.problems, []);
   const report = await validateProductConfiguration(media, { capabilities: { templates: ['player-1', 'player-2', 'player-3', 'player-4'] } });
-  assert.deepEqual(report, { blocking: [], warnings: [] });
+  assert.deepEqual(report.blocking, []);
+  if (config.schema_version === 1) assert.deepEqual(report.warnings, []); // from 2 an editor may leave a product empty
 });
 
-test('products, books, experiences and their settings match the app', async () => {
+test('products, books, experiences and their settings match the app', { skip: config?.schema_version !== 1 }, async () => {
   const products = await appProducts();
   const files = new Map();
   for (const reference of [config.products, config.product_books, config.book_experiences]) files.set(reference.path, await readText(reference.path));
@@ -43,20 +44,20 @@ test('products, books, experiences and their settings match the app', async () =
 
 test('every product, book and experience has an English name, and each book experience has its own configuration', async () => {
   const paths = new Set();
-  let count = 0;
-  for (const product of await listMediaProducts(media)) {
+  const pairs = new Set();
+  for (const product of await listMediaProducts(media, { includeDisabled: true })) {
     assert.notEqual(product.name, product.product_id);
-    for (const book of await listMediaBooks(media, product.product_id)) {
+    for (const book of await listMediaBooks(media, product.product_id, { includeDisabled: true })) {
       assert.notEqual(book.name, book.book_id);
-      for (const { experience_id: experienceId, name } of await listMediaExperiences(media, { productId: product.product_id, bookId: book.book_id })) {
+      for (const { experience_id: experienceId, name } of await listMediaExperiences(media, { productId: product.product_id, bookId: book.book_id, includeDisabled: true })) {
         assert.notEqual(name, experienceId);
         const experience = await readMediaExperience(media, { productId: product.product_id, bookId: book.book_id, experienceId });
-        count += 1;
+        pairs.add(`${book.book_id}/${experienceId}`);
         paths.add(experience.path);
         for (const path of Object.values(experience.resources)) assert.ok(path.startsWith(`book/${book.book_id}/`), `${path} belongs to ${book.book_id}`);
       }
     }
   }
-  assert.ok(count > 0);
-  assert.equal(paths.size, count);
+  assert.ok(pairs.size > 0);
+  assert.equal(paths.size, pairs.size);
 });

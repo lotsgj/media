@@ -9,6 +9,7 @@ const kit = await import(pathToFileURL(path.resolve(import.meta.dirname, '../../
 
 test('each media file is checked against the kit limit for its use; other files are not', () => {
   assert.equal(sizeUseOf({ path: 'image/profile/acharya/GJ-09VX-E4D8-1.webp', mime_type: 'image/webp' }), 'acharya-portrait');
+  assert.equal(sizeUseOf({ path: 'image/bhagavad-gita/experience-card/gita-sara.webp', mime_type: 'image/webp' }), 'experience-card');
   assert.equal(sizeUseOf({ path: 'image/bhagavad-gita/gita-sara/illustration/1.1-1.webp', mime_type: 'image/webp' }), 'image');
   assert.equal(sizeUseOf({ path: 'audio/bhagavad-gita/chanting-swami-brahmananda/sa/chapter-01/01-001.mp3', mime_type: 'audio/mpeg' }), 'audio');
   assert.equal(sizeUseOf({ path: 'deck/bhagavad-gita/gita-sara/1.1.json', mime_type: 'application/json' }), 'deck');

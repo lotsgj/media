@@ -61,6 +61,7 @@ test('product, book and experience registries map to the kit platform contracts'
     'registry/products.csv': 'platform-products',
     'registry/product-books.csv': 'platform-product-books',
     'registry/book-experiences.csv': 'platform-book-experiences',
+    'registry/product-book-experiences.csv': 'platform-product-book-experiences',
     'registry/products_en.csv': 'platform-product-names',
     'registry/books_sa.csv': 'platform-book-names',
     'registry/experiences_kn.csv': 'platform-experience-names',
@@ -89,6 +90,26 @@ test('product_config hashes in catalog.json follow the registry files', async ()
   const hash = await sha256(changedBytes);
   assert.deepEqual(config, { schema_version: 1, products: { path: edited, hash }, product_names: { en: { path: edited, hash } } });
   await assert.rejects(build('registry/missing.csv'), /registry\/missing\.csv, which is not in the media folder/);
+});
+
+test('in product configuration 2, catalog.json holds the hash of every experience card picture in use, and only those', async () => {
+  const folder = nodeFolder(root);
+  const committed = JSON.parse(await readFile(new URL('../catalog.json', import.meta.url), 'utf8'));
+  // Two files that media has stand in for card pictures; the registry names one of them twice.
+  const [first, second] = ['image/bhagavad-gita/chapter-icons/chapter-01.svg', 'image/bhagavad-gita/chapter-icons/chapter-02.svg'];
+  const registry = 'registry/book-experiences.csv';
+  const build = (pictures, version = 2) => {
+    const catalog = { ...committed, product_config: { schema_version: version, book_experiences: { path: registry, hash: '' }, ...(version === 2 ? { card_image_hashes: { 'image/old.webp': 'x' } } : {}) } };
+    const rows = pictures.map((picture, index) => `book#experience-${index}#player-1#${index + 1}#${picture}`);
+    const text = ['book_id#experience_id#template_id#order#card_image_url', ...rows, ''].join('\n');
+    const read = async (file) => (file === 'catalog.json' ? Buffer.from(JSON.stringify(catalog)) : file === registry ? Buffer.from(text) : folder.read(file));
+    return inventory.build({ kitVersion, ...folder, read, sha256, reuseHashes: true, changed: new Set([registry]) });
+  };
+  const hashes = async (...options) => JSON.parse((await build(...options)).writes.get('catalog.json')).product_config.card_image_hashes;
+  assert.deepEqual(await hashes([second, first, '', first]), { [first]: await sha256(await folder.read(first)), [second]: await sha256(await folder.read(second)) });
+  assert.deepEqual(await hashes(['']), {});
+  assert.equal(await hashes([first], 1), undefined, 'configuration 1 has no card pictures');
+  await assert.rejects(build(['image/missing.webp']), /image\/missing\.webp, which is not in the media folder/);
 });
 
 test('which files belong to the inventory', () => {
