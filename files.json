@@ -11640,6 +11640,87 @@
       "state": "active"
     },
     {
+      "path": "docs/gita-sara-illustration-briefs/R.1.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 7270,
+      "hash": "4dd4b8819056c68c90651e803f79367355db5afc8f5761996ff62f39b7b966d8",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/R.2.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 7111,
+      "hash": "dbf6737f8c395704148eafee9c4a152d2556650fcdb6e49c0838b63cd68f5e70",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/R.3.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 7335,
+      "hash": "f786304d1baeceea0088ef10247cd62781083c78a4956254f70e698f4ef5a5d2",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/R.4.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 7421,
+      "hash": "f0a76b8be8a8dd9952fc67710d00216eb044d9d7eec6bfabb1e5ccaa1cc1f5bb",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/R.5.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 8017,
+      "hash": "ca98a2c406870d8bec1ec912ab8e67f877dbe62aeb155eae7eea84de33827c98",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/R.6.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 8177,
+      "hash": "ef8196a25f4d2fc4a4eef7f74e6e6cb3d916449c24adc8b5375d352c5f296bb9",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/R.7.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 7603,
+      "hash": "9051b52dfb7605d6ea1829e0fb493eccc1fa8ac601dd55a15a60846d98892dec",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/R.B.1.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 6619,
+      "hash": "b9063aa08a5ffe1924ede313e6fbcaec45cf7ab5997e5867bcb876f82f337dcf",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "docs/gita-sara-illustration-briefs/R.B.2.md",
+      "media_type": "docs",
+      "mime_type": "text/markdown",
+      "size": 6965,
+      "hash": "c69d00d35c42b693fa5c11e6c92dd2d3182abf48b6c85881ada31d38a1aa970a",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
       "path": "image/bhagavad-gita/chapter-icons/auspicious-prayers.svg",
       "media_type": "image",
       "mime_type": "image/svg+xml",
