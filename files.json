@@ -9412,7 +9412,7 @@
       "media_type": "book",
       "mime_type": "application/json",
       "size": 235093,
-      "hash": "e5c76f478c4c336492ad628a05e72f12767a192e6228e19b577de740b12ffb67",
+      "hash": "40e39c972ce2e9a2a7ebe3edd99d27dd0e8ff5b2e5a5850b87d89400836b5c62",
       "contract": "manifest",
       "state": "active"
     },
@@ -11481,8 +11481,8 @@
       "path": "docs/gita-sara-illustration-briefs/9.32.md",
       "media_type": "docs",
       "mime_type": "text/markdown",
-      "size": 6754,
-      "hash": "9f660fd095771680f0665d5218cf6449c4c5e5247229dc64e2a58202c8129f0e",
+      "size": 6761,
+      "hash": "477f66d3f4e6d48071c22e2d70774afee49d67a88ef7f9cf45a31d61947baca5",
       "contract": "asset",
       "state": "active"
     },
@@ -12804,8 +12804,8 @@
       "path": "image/bhagavad-gita/gita-sara/illustration/9.32-1.webp",
       "media_type": "image",
       "mime_type": "image/webp",
-      "size": 279138,
-      "hash": "f57b436a697c315a310360c3184c93bb8224633560c0247e495e8c24f9ecfdb6",
+      "size": 321852,
+      "hash": "27a53674b83ba6ec1d17799e46a00baba82b9ed3a4bbebdc04d10f01ca494913",
       "contract": "asset",
       "state": "active"
     },
