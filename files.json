@@ -9393,8 +9393,8 @@
       "path": "book/bhagavad-gita/illustration/gita-sara-illustrations/master_en.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 7765,
-      "hash": "501efd53c69d861d4fa1e1e5fc11c8c1aafaee4d94070bba4df4c3f2630dcc79",
+      "size": 7829,
+      "hash": "7c5815697dd54eb54b2d9f8f8564801acb19576da7f0c7f0226a72d129f4cd6e",
       "contract": "illustration-metadata",
       "state": "active"
     },
@@ -9402,8 +9402,8 @@
       "path": "book/bhagavad-gita/illustration/gita-sara-illustrations/master_kn.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 17568,
-      "hash": "bce3ffea37d7f5c6d09f59d99afe2ba602c486c60a357d4e36f19c284fc424ac",
+      "size": 17660,
+      "hash": "836e680c5a6dee9e5fadd7154d666ff21023e25e628cfb0d0fb138f1798f0550",
       "contract": "illustration-metadata",
       "state": "active"
     },
@@ -9412,7 +9412,7 @@
       "media_type": "book",
       "mime_type": "application/json",
       "size": 227635,
-      "hash": "5565ccf15971347b4e63bbfd4d47b0cd1296fc14ba4fbc25500fa73c199bd303",
+      "hash": "1d0db153142bfe74bca12e5978c26a1758807d68af425265a0e5fb1cabf08e65",
       "contract": "manifest",
       "state": "active"
     },
@@ -10725,8 +10725,8 @@
       "path": "docs/gita-sara-illustration-briefs/5.22.md",
       "media_type": "docs",
       "mime_type": "text/markdown",
-      "size": 6168,
-      "hash": "f9c5e8fecc1ef1be93df56c120e9c2982d440276ebe92175a0af27f8ad4e641a",
+      "size": 6692,
+      "hash": "9f90cd02c644c9ab861acbb143cb4e375ec5b23ffcf906671b23b5a1ef44de54",
       "contract": "asset",
       "state": "active"
     },
@@ -11832,8 +11832,8 @@
       "path": "image/bhagavad-gita/gita-sara/illustration/5.22-1.webp",
       "media_type": "image",
       "mime_type": "image/webp",
-      "size": 292956,
-      "hash": "f642bd22b571b3c6f6509631a821fc7fc570953cc4f2a41a791114a3e5a866d4",
+      "size": 337594,
+      "hash": "341b0f424a39e18a696c460e408e661bd03c5a92fb31b06273b0c5f574d19d65",
       "contract": "asset",
       "state": "active"
     },
