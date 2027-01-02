@@ -7,7 +7,7 @@
 | **Key word** | sarve bhavantu sukhinaḥ: may all be happy |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 166: many people hand in hand in a ring round the glowing Earth: "वसुधैव कुटुम्बकम्, One World, One Family" |
 | **Image file** | `M.7-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`M.7-1.webp`) |
 
 ## Idea
 

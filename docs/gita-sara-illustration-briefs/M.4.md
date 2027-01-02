@@ -7,7 +7,7 @@
 | **Key word** | antar-jyotir bahir-jyotiḥ: the light within, the light without |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 163: a person and the world inside a blue oval, "Maya / Mind, ever changing", and round it a golden ring, "Brahman / Totality, unchanging" |
 | **Image file** | `M.4-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`M.4-1.webp`) |
 
 ## Idea
 

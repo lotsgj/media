@@ -7,7 +7,7 @@
 | **Key word** | saha nāvavatu, saha nau bhunaktu: may we be protected together, nourished together |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 165: paper figures in a ring, hand in hand, with hearts between them: "Let's bring out the best in each other" |
 | **Image file** | `M.6-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`M.6-1.webp`) |
 
 ## Idea
 

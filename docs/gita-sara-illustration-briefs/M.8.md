@@ -7,7 +7,7 @@
 | **Key word** | lokāḥ samastāḥ sukhino bhavantu: may all beings be happy |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 167: a round Warli painting: rows of tiny white and black figures, people, trees and animals, dancing in a spiral round one small figure in the middle |
 | **Image file** | `M.8-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`M.8-1.webp`) |
 
 ## Idea
 

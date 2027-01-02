@@ -7,7 +7,7 @@
 | **Key word** | ātma-darśanaṃ brahma-darśanam: to see oneself is to see the Whole |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 164: a shining white figure meditating on a pink lotus, and above it a star whose rays fill the whole sky |
 | **Image file** | `M.5-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`M.5-1.webp`) |
 
 ## Idea
 

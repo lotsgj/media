@@ -7,7 +7,7 @@
 | **Key word** | ātmano mokṣārthaṃ jagad-dhitāya ca: for one’s own freedom and for the good of the world |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 168: "Hari Om Tat Sat", and the sign of Light of the Self Foundation: a blue lotus with a white heart and a flame in it |
 | **Image file** | `M.9-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`M.9-1.webp`) |
 
 ## Idea
 
