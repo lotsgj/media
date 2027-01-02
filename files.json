@@ -9276,8 +9276,8 @@
       "path": "book/bhagavad-gita/experience/gita-sara/illustrations.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 5412,
-      "hash": "0a4d57352a264f67236c0448362249ef0cf60c8dbbf4a409fe3b2046afa043fa",
+      "size": 5492,
+      "hash": "3ce5800655ecebedcef4cdf104547534004794d36305332c539c0ba72e0f3ab5",
       "contract": "composition",
       "state": "active"
     },
@@ -9285,8 +9285,8 @@
       "path": "book/bhagavad-gita/experience/gita-sara/media.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 6269,
-      "hash": "93b0a9cdf3c60f135d10289378c59751d39428e4e75fbb640cf3f08188d4eec3",
+      "size": 6361,
+      "hash": "1e5b3665f4d59ce5ecb23a42688468e515eeef6a49603ac36359d0c193d10169",
       "contract": "media-composition",
       "state": "active"
     },
@@ -9384,8 +9384,8 @@
       "path": "book/bhagavad-gita/illustration/gita-sara-illustrations/catalog.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 8792,
-      "hash": "f1673d492013fe1fd5cf4469424c64a5d2934ea62a148a90ba69b807515bb872",
+      "size": 8920,
+      "hash": "f96af85528a65f5ff3f377f83c6f78391f28e78bf34eea74a2f20137c87f2b5f",
       "contract": "illustration-catalog",
       "state": "active"
     },
@@ -9393,8 +9393,8 @@
       "path": "book/bhagavad-gita/illustration/gita-sara-illustrations/master_en.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 24761,
-      "hash": "315f256897986f6da84815ad726344ed061969e7c6cd95a8362a777402b657fd",
+      "size": 25197,
+      "hash": "85fabd7281735ab71b155dde552dc3cdb7fabef181eb8459b6ec5b945aa11408",
       "contract": "illustration-metadata",
       "state": "active"
     },
@@ -9402,8 +9402,8 @@
       "path": "book/bhagavad-gita/illustration/gita-sara-illustrations/master_kn.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 54930,
-      "hash": "8d7cc5d2111c8c191d2b42836074ca17026b6a457ba3adc36e8820528342073d",
+      "size": 56034,
+      "hash": "a4476be3c51beb3af8d1554fbde7cab221929a95b8dcd3fa7445e21d2c47c888",
       "contract": "illustration-metadata",
       "state": "active"
     },
@@ -9411,8 +9411,8 @@
       "path": "book/bhagavad-gita/manifest.json",
       "media_type": "book",
       "mime_type": "application/json",
-      "size": 242253,
-      "hash": "7c9a1572b54cbda4cb6816784a278201337c645f20b75880f065583aa7ef7d42",
+      "size": 242587,
+      "hash": "152b4d3bcaa6c2eebea2834a75c44112e33bab0c123c96e71a22d66c9fdb13f2",
       "contract": "manifest",
       "state": "active"
     },
@@ -10707,8 +10707,8 @@
       "path": "docs/gita-sara-illustration-briefs/18.66.md",
       "media_type": "docs",
       "mime_type": "text/markdown",
-      "size": 7002,
-      "hash": "dcf5e498ce075c6dbe5d8d27679257479752dc2c0c3145c6af3191cc462e6d9e",
+      "size": 7107,
+      "hash": "c50b4feb60a38bff5d3683dedb5563e134ccbfda41ede76c407ef5dd5c635184",
       "contract": "asset",
       "state": "active"
     },
@@ -10734,8 +10734,8 @@
       "path": "docs/gita-sara-illustration-briefs/18.78.md",
       "media_type": "docs",
       "mime_type": "text/markdown",
-      "size": 8344,
-      "hash": "c37d46a6b9cb8ece9ff6f2aea20fd62faad2871ae63f1ae7e0d1ca72ced5821f",
+      "size": 7465,
+      "hash": "9e89efc6256ce1ebdcef799405a48b61045e2e89c34ab0c8f37b3654a93b323a",
       "contract": "asset",
       "state": "active"
     },
@@ -12378,6 +12378,15 @@
       "state": "active"
     },
     {
+      "path": "image/bhagavad-gita/gita-sara/illustration/18.66-1.webp",
+      "media_type": "image",
+      "mime_type": "image/webp",
+      "size": 262422,
+      "hash": "8b765514e548bb73286f5a39c26083afeb2eece6222282740f769f396f994ad6",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
       "path": "image/bhagavad-gita/gita-sara/illustration/18.68-1.webp",
       "media_type": "image",
       "mime_type": "image/webp",
@@ -12392,6 +12401,15 @@
       "mime_type": "image/webp",
       "size": 282514,
       "hash": "ca932cba4531d6c230fb8f5f63511e44a7e4382fc40f8df101b27e137a8bd08f",
+      "contract": "asset",
+      "state": "active"
+    },
+    {
+      "path": "image/bhagavad-gita/gita-sara/illustration/18.78-1.webp",
+      "media_type": "image",
+      "mime_type": "image/webp",
+      "size": 296098,
+      "hash": "257af1ee019e91066ac61a9d2a9cbeaf506f3349acb1ee57a3f5770ec05ff97a",
       "contract": "asset",
       "state": "active"
     },
