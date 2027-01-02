@@ -4293,11 +4293,11 @@
     },
     {
       "path": "book/bhagavad-gita/experience/gita-sara/illustrations.csv",
-      "hash": "e2696e59a2b043f37b7d9f32e5cf14d1c36d034d3209e1f2881dc6f2536ea038"
+      "hash": "7bad1ebf54d9637be18ee33ed0b94eb67023dce83a15d46c8821335d71db80a9"
     },
     {
       "path": "book/bhagavad-gita/experience/gita-sara/media.csv",
-      "hash": "8f04f4915dd510fb9e5c6e1e40f9131d38324f9a293a6722d6125e9c7c5cf10e"
+      "hash": "d2e49561d3726bf9dac5f3b2d25eb3444927c5d0366b1b0aa72cbbdb0817e37a"
     },
     {
       "path": "book/bhagavad-gita/experience/gita-sara/sequence.csv",
@@ -4341,15 +4341,15 @@
     },
     {
       "path": "book/bhagavad-gita/illustration/gita-sara-illustrations/catalog.csv",
-      "hash": "782b07283f3138ea6a5811afd1e42649faaf133b031d19fd4e09535dd7a577fa"
+      "hash": "49c5391a73549c4780b88c2a0f9411e55f3e18f10782b4371bdf2a8c5ed575bf"
     },
     {
       "path": "book/bhagavad-gita/illustration/gita-sara-illustrations/master_en.csv",
-      "hash": "118a2809fd84e4a8eadd7a5c3696ac3dfa4d3b4b1dc80635278e8882de8b9064"
+      "hash": "9a1579216b2182d27c034f8235ff74a9d494488ab144062597da6adb0d2f7bd9"
     },
     {
       "path": "book/bhagavad-gita/illustration/gita-sara-illustrations/master_kn.csv",
-      "hash": "eb5daf6b40f97f6b9b70786f303b630e61b90f7fa8f20e97f0dc8e968ede0f44"
+      "hash": "1c50c4de706040001c58e971c35a10a18fa719bbd43a1c14eadec3312bcd8af0"
     },
     {
       "path": "book/bhagavad-gita/questions/gita-sara-contemplations/catalog.csv",
@@ -4956,6 +4956,10 @@
       "hash": "e54d67b9fa83472900ed2ae1f01a221a5549a25fbd1f014606e90cc5ee0c1618"
     },
     {
+      "path": "image/bhagavad-gita/gita-sara/illustration/4.34-1.webp",
+      "hash": "3f7c6ddc51b7017fbecd2ac55d61ed67298364f3f17e9bb71e4b8e2556cbdadd"
+    },
+    {
       "path": "image/bhagavad-gita/gita-sara/illustration/4.6-1.webp",
       "hash": "5f36c0d1308fbb4145b5c828f96052a3097f57d484cf1d984d72adf7f26595f0"
     },
@@ -5300,5 +5304,5 @@
       "hash": "d7889612e3c6be61427d38edca377e58710522889bc8cdadd229a613d4656f15"
     }
   ],
-  "updated_at": "2027-01-02T07:25:08.705Z"
+  "updated_at": "2027-01-02T07:40:19.397Z"
 }
