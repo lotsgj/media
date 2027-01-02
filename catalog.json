@@ -10,7 +10,7 @@
         {
           "id": "all",
           "path": "files.json",
-          "hash": "bcddde8b109170f2deda5107b1c155e7fa80e52c622bca64a7625f632efadd9b"
+          "hash": "d1442f935115463506cc1b86e523b507326a18cce5a6819f5fefa25c0dfeb3b4"
         }
       ]
     }
@@ -19,7 +19,7 @@
     {
       "book_id": "bhagavad-gita",
       "manifest": "book/bhagavad-gita/manifest.json",
-      "manifest_hash": "ca7cb6b15662a0e6a74dc241700832fb33dedc6e658d2c368ea640ec8969e4e4"
+      "manifest_hash": "ff56cc566483bc9dd4b814422fbaea469b9503817f10cab0bc93b83fad83aab1"
     },
     {
       "book_id": "ganesha-atharva",
