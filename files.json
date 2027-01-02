@@ -9393,8 +9393,8 @@
       "path": "book/bhagavad-gita/illustration/gita-sara-illustrations/master_en.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 28532,
-      "hash": "9a1579216b2182d27c034f8235ff74a9d494488ab144062597da6adb0d2f7bd9",
+      "size": 33934,
+      "hash": "b1b0285fc4552c1cef15d6a524cdfd28b376718690ac2e78ceff2ae535520fbf",
       "contract": "illustration-metadata",
       "state": "active"
     },
@@ -9402,8 +9402,8 @@
       "path": "book/bhagavad-gita/illustration/gita-sara-illustrations/master_kn.csv",
       "media_type": "book",
       "mime_type": "text/csv",
-      "size": 62758,
-      "hash": "1c50c4de706040001c58e971c35a10a18fa719bbd43a1c14eadec3312bcd8af0",
+      "size": 76061,
+      "hash": "4d5ac4b4c9b08bde7c323639f96ff7c6d52d1f440011b1b258acee679b29b025",
       "contract": "illustration-metadata",
       "state": "active"
     },
@@ -9412,7 +9412,7 @@
       "media_type": "book",
       "mime_type": "application/json",
       "size": 245228,
-      "hash": "8eeec191d3b8ff57d1ae83f75af7eb488af9b739908f6d3a25aaf841f1b18c2b",
+      "hash": "b5f3301e3b3a5c74c09bef669b5bb4554d120d42d6b24b0e3ab3d07eeb6b0330",
       "contract": "manifest",
       "state": "active"
     },

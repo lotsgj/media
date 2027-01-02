@@ -93,7 +93,9 @@ test('adding a picture reproduces the committed rows, in Gita Sara order', () =>
     const before = new Map(texts);
     const writes = illustrations.add(request({ texts, sid, fileName: url.split('/').at(-1), descriptions: { en: dropped[FILES.en][2], kn: dropped[FILES.kn][2] } }));
     assert.deepEqual([...writes.keys()].sort(), [...tables].sort());
-    for (const file of tables) assert.equal(writes.get(file), real.get(file), `${file} after adding ${sid}`);
+    // Everything but the caption, which is written later: a new picture starts without one.
+    const uncaptioned = (file) => ([FILES.en, FILES.kn].includes(file) ? real.get(file).split('\n').map((line) => (line.startsWith(`${sid}#`) ? line.replace(/#[^#]*$/, '#') : line)).join('\n') : real.get(file));
+    for (const file of tables) assert.equal(writes.get(file), uncaptioned(file), `${file} after adding ${sid}`);
     assert.deepEqual(texts, before, 'the texts passed in are not changed');
   }
 });
