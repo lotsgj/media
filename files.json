@@ -9412,7 +9412,7 @@
       "media_type": "book",
       "mime_type": "application/json",
       "size": 244072,
-      "hash": "a65c20f87554ff45e9c26e8928a6d934283c9179e65f0b6fc91b0778ffeb501d",
+      "hash": "ca7cb6b15662a0e6a74dc241700832fb33dedc6e658d2c368ea640ec8969e4e4",
       "contract": "manifest",
       "state": "active"
     },
@@ -13443,8 +13443,8 @@
       "path": "image/bhagavad-gita/gita-sara/illustration/R.B.2-1.webp",
       "media_type": "image",
       "mime_type": "image/webp",
-      "size": 253908,
-      "hash": "a5504316c5a22516ebf687975e1963bfe3dc5d559271c2ffda9f8f5154e5315c",
+      "size": 1181342,
+      "hash": "fa0686ed51f5778f7900ae3c6ba7b0cb45a04f164e6230aa19b6db77d8edc014",
       "contract": "asset",
       "state": "active"
     },
