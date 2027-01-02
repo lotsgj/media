@@ -1,6 +1,6 @@
 {
   "content_version": "2026.11.08.1",
-  "updated_at": "2027-01-02T00:30:06.951Z",
+  "updated_at": "2027-01-02T03:13:34.832Z",
   "mounts": [
     {
       "mount_id": "media",
@@ -10,7 +10,7 @@
         {
           "id": "all",
           "path": "files.json",
-          "hash": "6864239837c5da3a04cf213de35d9c32357ecbcd2efdd2f1274d89178daf8e03"
+          "hash": "85860be8ee4938b58e454036013df0c8d56ab99cb32b4e585aa9c2e74fb3d97e"
         }
       ]
     }
@@ -19,7 +19,7 @@
     {
       "book_id": "bhagavad-gita",
       "manifest": "book/bhagavad-gita/manifest.json",
-      "manifest_hash": "203707560087f3bf6a1d896395843acff73fce360b81a4b02b2593e49a521447"
+      "manifest_hash": "52f45bdd4631ebe7addec4d6fb3cc83a4e9db68241e0bf1d6ebe8aff215f3232"
     },
     {
       "book_id": "ganesha-atharva",
