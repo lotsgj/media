@@ -4293,11 +4293,11 @@
     },
     {
       "path": "book/bhagavad-gita/experience/gita-sara/illustrations.csv",
-      "hash": "36e6cb6a0369d7860b4fa0b0e6c1c0d8143bd27d736347531cbde62cd59852ba"
+      "hash": "0a4d57352a264f67236c0448362249ef0cf60c8dbbf4a409fe3b2046afa043fa"
     },
     {
       "path": "book/bhagavad-gita/experience/gita-sara/media.csv",
-      "hash": "85b450ee63cb08be53cfaef1cfe04b34e9df09f364eaa132d4fe99e266dd995e"
+      "hash": "93b0a9cdf3c60f135d10289378c59751d39428e4e75fbb640cf3f08188d4eec3"
     },
     {
       "path": "book/bhagavad-gita/experience/gita-sara/sequence.csv",
@@ -4341,15 +4341,15 @@
     },
     {
       "path": "book/bhagavad-gita/illustration/gita-sara-illustrations/catalog.csv",
-      "hash": "e5bbcf63a74a9357bedaa9962d8860ecb263c6a9e79f70ea15c305d41ca579e7"
+      "hash": "f1673d492013fe1fd5cf4469424c64a5d2934ea62a148a90ba69b807515bb872"
     },
     {
       "path": "book/bhagavad-gita/illustration/gita-sara-illustrations/master_en.csv",
-      "hash": "f19f044e3c73b3f83aff68760647441d33b54e332227a0122ab97d488ccdcfaf"
+      "hash": "315f256897986f6da84815ad726344ed061969e7c6cd95a8362a777402b657fd"
     },
     {
       "path": "book/bhagavad-gita/illustration/gita-sara-illustrations/master_kn.csv",
-      "hash": "f52f4dfd4e34d94e21a10798042b6cb7032ba291f1631ad30689130c5ed85fdc"
+      "hash": "8d7cc5d2111c8c191d2b42836074ca17026b6a457ba3adc36e8820528342073d"
     },
     {
       "path": "book/bhagavad-gita/questions/gita-sara-contemplations/catalog.csv",
@@ -4808,6 +4808,18 @@
       "hash": "2635b9d4aba6c689049347e714d755fc7bb62c02950e5e633c910e48d0b073de"
     },
     {
+      "path": "image/bhagavad-gita/gita-sara/illustration/18.65-1.webp",
+      "hash": "4adaf4d90d2faa52704e59adcfd85bb56d13d93dde790db7197dd4c290bdcf82"
+    },
+    {
+      "path": "image/bhagavad-gita/gita-sara/illustration/18.68-1.webp",
+      "hash": "f4656e5fab07138ac29a9fd0beb250c9b8dade93ddc8261f7f6abb615b81d125"
+    },
+    {
+      "path": "image/bhagavad-gita/gita-sara/illustration/18.69-1.webp",
+      "hash": "ca932cba4531d6c230fb8f5f63511e44a7e4382fc40f8df101b27e137a8bd08f"
+    },
+    {
       "path": "image/bhagavad-gita/gita-sara/illustration/2.11-1.webp",
       "hash": "433618f68f4b9eece071bf4a63ab8cca7ef26029f4899bdc34999e8c393eafb8"
     },
@@ -5202,7 +5214,23 @@
     {
       "path": "image/bhagavad-gita/gita-sara/illustration/D.9-1.webp",
       "hash": "9ada369a333800f601baede350c489cfc851e85a6a5a858fbeff746b06166910"
+    },
+    {
+      "path": "image/bhagavad-gita/gita-sara/illustration/R.1-1.webp",
+      "hash": "3da9929deee072e91263a68297f116b5b4dac6791566900f70b5c8df8fac07d7"
+    },
+    {
+      "path": "image/bhagavad-gita/gita-sara/illustration/R.2-1.webp",
+      "hash": "5ad1f636c6c1ee8030e037f35101fd7ac6a87dc4be1d517b5f8d428c0d0df260"
+    },
+    {
+      "path": "image/bhagavad-gita/gita-sara/illustration/R.B.1-1.webp",
+      "hash": "5575e2cc7d3ca69e55d4a224002f165aea8dc5cdda11ebd3b0f26da56d699460"
+    },
+    {
+      "path": "image/bhagavad-gita/gita-sara/illustration/R.B.2-1.webp",
+      "hash": "a5504316c5a22516ebf687975e1963bfe3dc5d559271c2ffda9f8f5154e5315c"
     }
   ],
-  "updated_at": "2027-01-02T04:45:37.544Z"
+  "updated_at": "2027-01-02T05:25:37.400Z"
 }

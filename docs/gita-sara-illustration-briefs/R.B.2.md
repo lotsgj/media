@@ -7,7 +7,7 @@
 | **Key word** | jñāna, icchā, kriyā: the powers to know, to wish and to act |
 | **Deck** | Gita Sara-126-Eng-Illustrated, no slide of its own; slide 150 opens the Gita Aarati with the Bhagavad Gita with a string of prayer beads on it, and below it a silver plate with five burning lamps and flowers |
 | **Image file** | `R.B.2-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`R.B.2-1.webp`) |
 
 ## Idea
 

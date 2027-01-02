@@ -7,7 +7,7 @@
 | **Key word** | karma-sumarma-prakāśini, kāmāsakti-harā: you show the secret of action and take away clinging |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 152: the Bhagavad Gita with a string of prayer beads on it, and below it a silver plate with five burning lamps and flowers |
 | **Image file** | `R.2-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`R.2-1.webp`) |
 
 ## Idea
 

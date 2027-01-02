@@ -7,7 +7,7 @@
 | **Key word** | hari-hiya-kamala-vihāriṇi: you who play in the lotus of Hari’s heart |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 151: the Bhagavad Gita with a string of prayer beads on it, and below it a silver plate with five burning lamps and flowers |
 | **Image file** | `R.1-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`R.1-1.webp`) |
 
 ## Idea
 

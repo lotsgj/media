@@ -7,7 +7,7 @@
 | **Key word** | śrī sadgurudevāya namaḥ: salutations to the divine Sadguru |
 | **Deck** | Gita Sara-126-Eng-Illustrated, no slide of its own; slide 150 opens the Gita Aarati with the Bhagavad Gita with a string of prayer beads on it, and below it a silver plate with five burning lamps and flowers |
 | **Image file** | `R.B.1-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`R.B.1-1.webp`) |
 
 ## Idea
 
