@@ -7,7 +7,7 @@
 | **Key word** | jaya bhagavad gīte: glory to you, Mother Gita |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 158: the Bhagavad Gita with a string of prayer beads on it, and below it a silver plate with five burning lamps and flowers |
 | **Image file** | `R.8-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`R.8-1.webp`) |
 
 ## Idea
 

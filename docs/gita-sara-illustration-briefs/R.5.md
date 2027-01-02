@@ -7,7 +7,7 @@
 | **Key word** | āsura-bhāva-vināśini, daivī sadguṇa-dāyini: you end the demon moods and give divine qualities |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 155: the Bhagavad Gita with a string of prayer beads on it, and below it a silver plate with five burning lamps and flowers |
 | **Image file** | `R.5-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`R.5-1.webp`) |
 
 ## Idea
 

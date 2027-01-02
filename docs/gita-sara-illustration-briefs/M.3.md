@@ -7,7 +7,7 @@
 | **Key word** | śivo’ham: I am Shiva |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 162: "Who am I?": a finger points to the moon, and a person wonders whether to look at the finger or at the moon |
 | **Image file** | `M.3-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`M.3-1.webp`) |
 
 ## Idea
 

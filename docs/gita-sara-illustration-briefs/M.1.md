@@ -7,7 +7,7 @@
 | **Key word** | asato mā sad gamaya: lead me from the unreal to the real |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 160: one burning lamp in the shape of a lotus, on black |
 | **Image file** | `M.1-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`M.1-1.webp`) |
 
 ## Idea
 

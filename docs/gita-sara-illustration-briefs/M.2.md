@@ -7,7 +7,7 @@
 | **Key word** | pūrṇam adaḥ pūrṇam idam: that is complete, this is complete |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 161: a sky full of stars; "1 ÷ 0 = ∞, Somebody, Nobody, Everybody"; and a small painting of the whole world: sun, lake, trees, a cow and a person |
 | **Image file** | `M.2-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`M.2-1.webp`) |
 
 ## Idea
 

@@ -7,7 +7,7 @@
 | **Key word** | bhava-bhaya-hāriṇi tāriṇi: you take away the fear of this world and carry us across |
 | **Deck** | Gita Sara-126-Eng-Illustrated, slide 154: the Bhagavad Gita with a string of prayer beads on it, and below it a silver plate with five burning lamps and flowers |
 | **Image file** | `R.4-1.webp` (see Output file) |
-| **Status** | Brief ready; picture not generated |
+| **Status** | Listed in Gita Sara (`R.4-1.webp`) |
 
 ## Idea
 
